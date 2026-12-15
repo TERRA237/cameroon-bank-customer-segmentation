@@ -1,0 +1,2001 @@
+customer_id,city,segment,recency_days,frequency,monetary_xaf
+C50000,Bafoussam,Salaried everyday,9.0,55.0,2782900.0
+C50001,Kribi,Business & SME,1.0,193.0,141777200.0
+C50002,Douala,Active traders,3.0,133.0,18677800.0
+C50003,Kribi,Active traders,2.0,112.0,17638800.0
+C50004,Limbe,Active traders,3.0,141.0,18244100.0
+C50005,Limbe,Remittance receivers,13.0,14.0,2903100.0
+C50006,Yaounde,Dormant / at risk,8.0,3.0,148500.0
+C50007,Garoua,Salaried everyday,12.0,54.0,2984100.0
+C50008,Yaounde,Business & SME,4.0,172.0,146083600.0
+C50009,Garoua,Salaried everyday,10.0,66.0,4100900.0
+C50010,Douala,Dormant / at risk,61.0,5.0,142000.0
+C50011,Bamenda,Dormant / at risk,30.0,5.0,114700.0
+C50012,Douala,Business & SME,3.0,178.0,135961500.0
+C50013,Douala,Remittance receivers,53.0,17.0,3660900.0
+C50014,Yaounde,Active traders,4.0,141.0,20047700.0
+C50015,Douala,Dormant / at risk,166.0,1.0,55400.0
+C50016,Douala,Active traders,4.0,135.0,19618100.0
+C50017,Bamenda,Salaried everyday,5.0,74.0,4094000.0
+C50018,Bamenda,Salaried everyday,7.0,41.0,2320900.0
+C50019,Garoua,Salaried everyday,6.0,48.0,2429300.0
+C50020,Buea,Active traders,1.0,118.0,16053300.0
+C50021,Douala,Active traders,4.0,111.0,16820700.0
+C50022,Bamenda,Business & SME,5.0,173.0,136621900.0
+C50023,Douala,Salaried everyday,11.0,57.0,3204200.0
+C50024,Bafoussam,Active traders,1.0,136.0,21114100.0
+C50025,Douala,Active traders,5.0,125.0,17522600.0
+C50026,Douala,Salaried everyday,3.0,45.0,2903900.0
+C50027,Garoua,Active traders,7.0,139.0,20602800.0
+C50028,Bamenda,Active traders,7.0,147.0,19819300.0
+C50029,Douala,Salaried everyday,4.0,55.0,3589900.0
+C50030,Bamenda,Salaried everyday,10.0,49.0,2325600.0
+C50031,Douala,Dormant / at risk,6.0,4.0,116400.0
+C50032,Yaounde,Remittance receivers,51.0,15.0,2944700.0
+C50033,Bamenda,Business & SME,1.0,186.0,152318900.0
+C50034,Douala,Salaried everyday,7.0,45.0,2791500.0
+C50035,Yaounde,Dormant / at risk,281.0,6.0,186300.0
+C50036,Yaounde,Active traders,8.0,137.0,22076900.0
+C50037,Bafoussam,Active traders,1.0,127.0,17731000.0
+C50038,Douala,Dormant / at risk,19.0,8.0,220400.0
+C50039,Yaounde,Salaried everyday,11.0,53.0,2481700.0
+C50040,Bamenda,Business & SME,2.0,197.0,157468700.0
+C50041,Douala,Salaried everyday,13.0,57.0,2956900.0
+C50042,Yaounde,Salaried everyday,5.0,49.0,2658000.0
+C50043,Douala,Remittance receivers,47.0,25.0,5034300.0
+C50044,Yaounde,Salaried everyday,15.0,56.0,2722800.0
+C50045,Yaounde,Active traders,4.0,138.0,20341200.0
+C50046,Bafoussam,Active traders,2.0,146.0,21761100.0
+C50047,Yaounde,Salaried everyday,7.0,51.0,2600600.0
+C50048,Buea,Remittance receivers,9.0,23.0,3852500.0
+C50049,Garoua,Active traders,5.0,124.0,18601100.0
+C50050,Douala,Business & SME,10.0,207.0,164579200.0
+C50051,Yaounde,Active traders,1.0,103.0,14043000.0
+C50052,Bafoussam,Active traders,3.0,144.0,22001700.0
+C50053,Yaounde,Active traders,15.0,141.0,18366700.0
+C50054,Douala,Active traders,3.0,120.0,18659200.0
+C50055,Douala,Business & SME,4.0,192.0,149257400.0
+C50056,Bamenda,Active traders,15.0,141.0,20447800.0
+C50057,Douala,Active traders,4.0,138.0,21104300.0
+C50058,Yaounde,Salaried everyday,4.0,49.0,2506600.0
+C50059,Kribi,Remittance receivers,18.0,16.0,4321600.0
+C50060,Bamenda,Active traders,2.0,131.0,17825400.0
+C50061,Douala,Salaried everyday,13.0,42.0,2504200.0
+C50062,Garoua,Active traders,1.0,127.0,17731800.0
+C50063,Bafoussam,Salaried everyday,5.0,54.0,2811300.0
+C50064,Garoua,Dormant / at risk,144.0,6.0,190400.0
+C50065,Douala,Dormant / at risk,22.0,4.0,104200.0
+C50066,Limbe,Salaried everyday,12.0,55.0,3389000.0
+C50067,Bafoussam,Active traders,3.0,129.0,17030600.0
+C50068,Douala,Remittance receivers,15.0,15.0,2827800.0
+C50069,Yaounde,Salaried everyday,15.0,47.0,2220700.0
+C50070,Douala,Active traders,3.0,135.0,18261100.0
+C50071,Douala,Active traders,1.0,121.0,16705200.0
+C50072,Douala,Remittance receivers,14.0,14.0,2346000.0
+C50073,Douala,Dormant / at risk,122.0,3.0,64900.0
+C50074,Buea,Dormant / at risk,263.0,4.0,183800.0
+C50075,Yaounde,Business & SME,1.0,174.0,129516900.0
+C50076,Yaounde,Salaried everyday,11.0,48.0,2676900.0
+C50077,Yaounde,Dormant / at risk,249.0,5.0,178500.0
+C50078,Limbe,Salaried everyday,4.0,41.0,2207700.0
+C50079,Yaounde,Salaried everyday,32.0,61.0,3428600.0
+C50080,Yaounde,Salaried everyday,6.0,47.0,2874700.0
+C50081,Douala,Business & SME,2.0,182.0,143049400.0
+C50082,Douala,Active traders,6.0,142.0,21513300.0
+C50083,Douala,Salaried everyday,12.0,52.0,3104500.0
+C50084,Yaounde,Salaried everyday,3.0,61.0,3124300.0
+C50085,Yaounde,Business & SME,3.0,179.0,135559600.0
+C50086,Yaounde,Active traders,2.0,117.0,17011100.0
+C50087,Bamenda,Business & SME,1.0,175.0,131587800.0
+C50088,Douala,Active traders,4.0,129.0,18326500.0
+C50089,Yaounde,Dormant / at risk,172.0,1.0,22100.0
+C50090,Limbe,Dormant / at risk,51.0,3.0,62000.0
+C50091,Yaounde,Salaried everyday,9.0,57.0,2808500.0
+C50092,Bamenda,Dormant / at risk,167.0,1.0,20900.0
+C50093,Yaounde,Remittance receivers,29.0,13.0,2867000.0
+C50094,Douala,Business & SME,11.0,176.0,135906300.0
+C50095,Kribi,Business & SME,3.0,196.0,147777900.0
+C50096,Yaounde,Active traders,1.0,113.0,16663700.0
+C50097,Douala,Dormant / at risk,272.0,5.0,94800.0
+C50098,Yaounde,Salaried everyday,17.0,44.0,2402200.0
+C50099,Douala,Active traders,11.0,149.0,20669800.0
+C50100,Yaounde,Dormant / at risk,95.0,2.0,53600.0
+C50101,Yaounde,Salaried everyday,7.0,39.0,2145300.0
+C50102,Douala,Business & SME,3.0,175.0,135482300.0
+C50103,Buea,Active traders,4.0,129.0,17605200.0
+C50104,Douala,Remittance receivers,66.0,16.0,3047700.0
+C50105,Yaounde,Salaried everyday,2.0,62.0,3356400.0
+C50106,Bafoussam,Business & SME,3.0,197.0,164875800.0
+C50107,Yaounde,Dormant / at risk,299.0,3.0,144700.0
+C50108,Buea,Business & SME,2.0,181.0,132775100.0
+C50109,Bamenda,Salaried everyday,5.0,48.0,2653400.0
+C50110,Bafoussam,Business & SME,6.0,158.0,119858400.0
+C50111,Yaounde,Salaried everyday,16.0,45.0,2265400.0
+C50112,Garoua,Business & SME,1.0,181.0,134935700.0
+C50113,Douala,Salaried everyday,13.0,48.0,2451300.0
+C50114,Buea,Salaried everyday,11.0,58.0,2971000.0
+C50115,Douala,Salaried everyday,3.0,50.0,2511000.0
+C50116,Douala,Salaried everyday,18.0,62.0,3490200.0
+C50117,Yaounde,Active traders,2.0,155.0,20377300.0
+C50118,Yaounde,Salaried everyday,7.0,37.0,1611100.0
+C50119,Kribi,Active traders,1.0,125.0,16230900.0
+C50120,Douala,Business & SME,2.0,177.0,144569900.0
+C50121,Yaounde,Dormant / at risk,194.0,2.0,53200.0
+C50122,Garoua,Active traders,5.0,135.0,20279500.0
+C50123,Garoua,Salaried everyday,6.0,69.0,3629100.0
+C50124,Yaounde,Salaried everyday,12.0,45.0,2438500.0
+C50125,Buea,Salaried everyday,9.0,51.0,2429100.0
+C50126,Douala,Business & SME,1.0,188.0,151465300.0
+C50127,Bamenda,Dormant / at risk,122.0,4.0,94400.0
+C50128,Douala,Active traders,3.0,132.0,16914900.0
+C50129,Douala,Active traders,4.0,137.0,20388800.0
+C50130,Kribi,Dormant / at risk,203.0,7.0,138300.0
+C50131,Kribi,Business & SME,1.0,165.0,129171100.0
+C50132,Bafoussam,Remittance receivers,13.0,13.0,3030300.0
+C50133,Yaounde,Dormant / at risk,108.0,3.0,56200.0
+C50134,Buea,Salaried everyday,2.0,53.0,2627600.0
+C50135,Yaounde,Business & SME,1.0,184.0,148160900.0
+C50136,Yaounde,Remittance receivers,12.0,22.0,4679900.0
+C50137,Douala,Dormant / at risk,60.0,4.0,66700.0
+C50138,Yaounde,Salaried everyday,11.0,69.0,3544500.0
+C50139,Douala,Business & SME,1.0,193.0,152976000.0
+C50140,Douala,Business & SME,2.0,182.0,145868400.0
+C50141,Douala,Active traders,5.0,137.0,19537400.0
+C50142,Bamenda,Salaried everyday,3.0,51.0,2631900.0
+C50143,Bafoussam,Active traders,9.0,120.0,16511300.0
+C50144,Garoua,Dormant / at risk,57.0,3.0,95700.0
+C50145,Buea,Salaried everyday,8.0,40.0,1806800.0
+C50146,Douala,Salaried everyday,7.0,54.0,2877600.0
+C50147,Kribi,Active traders,3.0,142.0,18848200.0
+C50148,Buea,Salaried everyday,1.0,51.0,2762500.0
+C50149,Yaounde,Salaried everyday,2.0,52.0,2798300.0
+C50150,Yaounde,Dormant / at risk,144.0,2.0,31500.0
+C50151,Douala,Salaried everyday,8.0,43.0,2221600.0
+C50152,Douala,Active traders,5.0,131.0,17028500.0
+C50153,Douala,Salaried everyday,13.0,45.0,2277000.0
+C50154,Yaounde,Business & SME,1.0,193.0,141645500.0
+C50155,Douala,Salaried everyday,3.0,47.0,2810500.0
+C50156,Kribi,Remittance receivers,54.0,12.0,2071100.0
+C50157,Buea,Active traders,4.0,132.0,18067700.0
+C50158,Yaounde,Salaried everyday,20.0,39.0,2252700.0
+C50159,Garoua,Remittance receivers,7.0,15.0,3538700.0
+C50160,Yaounde,Active traders,4.0,129.0,17748400.0
+C50161,Douala,Active traders,16.0,147.0,22744300.0
+C50162,Yaounde,Salaried everyday,3.0,55.0,3767400.0
+C50163,Douala,Remittance receivers,45.0,18.0,2995200.0
+C50164,Bafoussam,Active traders,2.0,139.0,18193400.0
+C50165,Garoua,Salaried everyday,8.0,56.0,2896400.0
+C50166,Douala,Dormant / at risk,378.0,2.0,38900.0
+C50167,Douala,Salaried everyday,3.0,47.0,2380200.0
+C50168,Douala,Salaried everyday,2.0,49.0,3045700.0
+C50169,Douala,Active traders,4.0,137.0,21371800.0
+C50170,Douala,Salaried everyday,18.0,45.0,2465300.0
+C50171,Bamenda,Salaried everyday,7.0,65.0,3665700.0
+C50172,Douala,Active traders,8.0,117.0,15771400.0
+C50173,Bamenda,Dormant / at risk,395.0,4.0,147000.0
+C50174,Douala,Dormant / at risk,99.0,4.0,125800.0
+C50175,Yaounde,Salaried everyday,6.0,54.0,3087300.0
+C50176,Bamenda,Dormant / at risk,89.0,1.0,33800.0
+C50177,Limbe,Salaried everyday,13.0,61.0,3315200.0
+C50178,Yaounde,Dormant / at risk,73.0,5.0,134500.0
+C50179,Yaounde,Salaried everyday,7.0,49.0,3066500.0
+C50180,Bafoussam,Remittance receivers,35.0,19.0,4685800.0
+C50181,Douala,Remittance receivers,14.0,21.0,4413400.0
+C50182,Douala,Dormant / at risk,269.0,5.0,90500.0
+C50183,Douala,Dormant / at risk,343.0,4.0,99700.0
+C50184,Douala,Salaried everyday,10.0,51.0,2543100.0
+C50185,Yaounde,Business & SME,1.0,192.0,158083900.0
+C50186,Bafoussam,Remittance receivers,5.0,23.0,4666000.0
+C50187,Limbe,Salaried everyday,8.0,39.0,2874500.0
+C50188,Douala,Business & SME,1.0,205.0,156078400.0
+C50189,Bamenda,Salaried everyday,7.0,53.0,3248100.0
+C50190,Yaounde,Salaried everyday,6.0,58.0,2794500.0
+C50191,Limbe,Active traders,3.0,141.0,19653700.0
+C50192,Kribi,Active traders,6.0,154.0,21233600.0
+C50193,Yaounde,Active traders,2.0,117.0,15217300.0
+C50194,Yaounde,Business & SME,5.0,173.0,134120100.0
+C50195,Garoua,Active traders,8.0,134.0,19674500.0
+C50196,Douala,Dormant / at risk,178.0,7.0,182700.0
+C50197,Bamenda,Salaried everyday,8.0,46.0,2452600.0
+C50198,Garoua,Salaried everyday,4.0,53.0,2627200.0
+C50199,Buea,Active traders,2.0,133.0,20454500.0
+C50200,Douala,Remittance receivers,22.0,16.0,3576900.0
+C50201,Yaounde,Business & SME,2.0,177.0,124159000.0
+C50202,Yaounde,Salaried everyday,2.0,59.0,2949900.0
+C50203,Douala,Remittance receivers,12.0,18.0,3981200.0
+C50204,Garoua,Remittance receivers,18.0,17.0,3906600.0
+C50205,Yaounde,Remittance receivers,44.0,21.0,4376200.0
+C50206,Yaounde,Salaried everyday,11.0,46.0,2657400.0
+C50207,Yaounde,Salaried everyday,3.0,48.0,2419400.0
+C50208,Douala,Dormant / at risk,105.0,5.0,134300.0
+C50209,Garoua,Dormant / at risk,226.0,9.0,259900.0
+C50210,Garoua,Salaried everyday,6.0,57.0,2972700.0
+C50211,Douala,Active traders,3.0,119.0,17582300.0
+C50212,Yaounde,Salaried everyday,10.0,39.0,2207100.0
+C50213,Douala,Active traders,7.0,101.0,16021300.0
+C50214,Douala,Salaried everyday,6.0,45.0,2641200.0
+C50215,Douala,Salaried everyday,5.0,47.0,2182300.0
+C50216,Garoua,Salaried everyday,16.0,62.0,3523100.0
+C50217,Garoua,Dormant / at risk,110.0,5.0,152900.0
+C50218,Yaounde,Active traders,2.0,153.0,21634400.0
+C50219,Douala,Salaried everyday,8.0,51.0,2757800.0
+C50220,Douala,Active traders,3.0,143.0,20105200.0
+C50221,Douala,Active traders,4.0,134.0,18508900.0
+C50222,Limbe,Business & SME,3.0,183.0,134628700.0
+C50223,Douala,Active traders,1.0,154.0,21768200.0
+C50224,Douala,Active traders,6.0,123.0,16956500.0
+C50225,Limbe,Salaried everyday,10.0,50.0,2631700.0
+C50226,Limbe,Active traders,5.0,138.0,19452900.0
+C50227,Yaounde,Dormant / at risk,148.0,1.0,61500.0
+C50228,Yaounde,Active traders,4.0,164.0,23857600.0
+C50229,Douala,Dormant / at risk,54.0,5.0,85500.0
+C50230,Yaounde,Salaried everyday,8.0,73.0,3954900.0
+C50231,Douala,Salaried everyday,12.0,50.0,2788900.0
+C50232,Douala,Dormant / at risk,564.0,2.0,87800.0
+C50233,Limbe,Active traders,8.0,117.0,17219500.0
+C50234,Douala,Active traders,3.0,126.0,19096100.0
+C50235,Douala,Active traders,3.0,138.0,18639500.0
+C50236,Douala,Salaried everyday,4.0,57.0,3192400.0
+C50237,Douala,Business & SME,3.0,194.0,147565100.0
+C50238,Douala,Active traders,7.0,126.0,17957800.0
+C50239,Limbe,Active traders,2.0,119.0,16646300.0
+C50240,Limbe,Remittance receivers,31.0,23.0,6610800.0
+C50241,Kribi,Dormant / at risk,437.0,1.0,105600.0
+C50242,Yaounde,Dormant / at risk,251.0,3.0,134500.0
+C50243,Kribi,Active traders,10.0,125.0,18757700.0
+C50244,Limbe,Salaried everyday,4.0,51.0,2729000.0
+C50245,Douala,Salaried everyday,9.0,48.0,3027800.0
+C50246,Yaounde,Active traders,5.0,114.0,16559700.0
+C50247,Bafoussam,Salaried everyday,8.0,57.0,2894700.0
+C50248,Douala,Salaried everyday,4.0,50.0,2596400.0
+C50249,Bamenda,Salaried everyday,7.0,60.0,3471900.0
+C50250,Yaounde,Dormant / at risk,17.0,4.0,137000.0
+C50251,Douala,Salaried everyday,21.0,55.0,3249900.0
+C50252,Bamenda,Salaried everyday,9.0,51.0,2581000.0
+C50253,Yaounde,Dormant / at risk,77.0,1.0,34400.0
+C50254,Douala,Business & SME,1.0,175.0,142456300.0
+C50255,Yaounde,Remittance receivers,25.0,17.0,2738300.0
+C50256,Douala,Active traders,5.0,139.0,20163400.0
+C50257,Yaounde,Dormant / at risk,225.0,2.0,46300.0
+C50258,Douala,Dormant / at risk,148.0,4.0,92900.0
+C50259,Douala,Active traders,6.0,121.0,16531700.0
+C50260,Douala,Dormant / at risk,118.0,4.0,103600.0
+C50261,Douala,Active traders,3.0,130.0,17730900.0
+C50262,Bamenda,Active traders,5.0,145.0,20838500.0
+C50263,Buea,Remittance receivers,31.0,14.0,2500400.0
+C50264,Douala,Business & SME,5.0,180.0,132639500.0
+C50265,Yaounde,Salaried everyday,1.0,60.0,2964700.0
+C50266,Buea,Active traders,7.0,129.0,20461100.0
+C50267,Yaounde,Salaried everyday,8.0,51.0,2617000.0
+C50268,Yaounde,Dormant / at risk,98.0,8.0,246100.0
+C50269,Bamenda,Active traders,5.0,131.0,19313400.0
+C50270,Yaounde,Salaried everyday,8.0,61.0,3359700.0
+C50271,Kribi,Dormant / at risk,85.0,5.0,178600.0
+C50272,Douala,Dormant / at risk,299.0,3.0,113200.0
+C50273,Douala,Remittance receivers,23.0,14.0,3203200.0
+C50274,Kribi,Active traders,3.0,119.0,17203600.0
+C50275,Yaounde,Active traders,8.0,136.0,19436800.0
+C50276,Yaounde,Salaried everyday,6.0,49.0,2777400.0
+C50277,Limbe,Salaried everyday,16.0,62.0,3144200.0
+C50278,Buea,Salaried everyday,4.0,52.0,2547500.0
+C50279,Buea,Active traders,7.0,128.0,18265900.0
+C50280,Douala,Remittance receivers,54.0,10.0,2062200.0
+C50281,Yaounde,Salaried everyday,10.0,64.0,3480900.0
+C50282,Garoua,Salaried everyday,6.0,58.0,2897300.0
+C50283,Yaounde,Business & SME,2.0,163.0,121696300.0
+C50284,Bafoussam,Dormant / at risk,82.0,5.0,257000.0
+C50285,Garoua,Dormant / at risk,126.0,3.0,77100.0
+C50286,Bafoussam,Remittance receivers,44.0,14.0,3062800.0
+C50287,Douala,Dormant / at risk,145.0,1.0,47000.0
+C50288,Bamenda,Active traders,4.0,148.0,21042300.0
+C50289,Limbe,Remittance receivers,2.0,23.0,5333000.0
+C50290,Yaounde,Active traders,1.0,118.0,17808000.0
+C50291,Douala,Active traders,6.0,115.0,15417000.0
+C50292,Bafoussam,Dormant / at risk,85.0,3.0,49000.0
+C50293,Douala,Active traders,9.0,145.0,21830700.0
+C50294,Yaounde,Remittance receivers,7.0,26.0,4981000.0
+C50295,Yaounde,Active traders,2.0,104.0,14626800.0
+C50296,Garoua,Salaried everyday,21.0,51.0,2817700.0
+C50297,Bamenda,Salaried everyday,13.0,48.0,2681800.0
+C50298,Buea,Active traders,4.0,131.0,18586300.0
+C50299,Douala,Remittance receivers,22.0,19.0,3249300.0
+C50300,Douala,Remittance receivers,19.0,14.0,2706400.0
+C50301,Limbe,Salaried everyday,4.0,54.0,3253800.0
+C50302,Yaounde,Salaried everyday,14.0,49.0,2497100.0
+C50303,Limbe,Active traders,16.0,123.0,17185400.0
+C50304,Yaounde,Salaried everyday,2.0,61.0,3197000.0
+C50305,Douala,Salaried everyday,4.0,43.0,2332400.0
+C50306,Bafoussam,Active traders,8.0,154.0,22312000.0
+C50307,Douala,Active traders,11.0,141.0,19417900.0
+C50308,Douala,Active traders,8.0,155.0,22768500.0
+C50309,Yaounde,Salaried everyday,5.0,43.0,2447500.0
+C50310,Bamenda,Salaried everyday,5.0,52.0,2903700.0
+C50311,Yaounde,Dormant / at risk,58.0,6.0,144500.0
+C50312,Yaounde,Active traders,2.0,123.0,18378400.0
+C50313,Yaounde,Dormant / at risk,244.0,2.0,89100.0
+C50314,Limbe,Dormant / at risk,66.0,4.0,105600.0
+C50315,Kribi,Salaried everyday,17.0,43.0,2425900.0
+C50316,Yaounde,Active traders,8.0,149.0,19677100.0
+C50317,Yaounde,Active traders,2.0,141.0,20360100.0
+C50318,Douala,Salaried everyday,22.0,66.0,3653200.0
+C50319,Bamenda,Salaried everyday,5.0,53.0,3062000.0
+C50320,Bafoussam,Dormant / at risk,87.0,1.0,12800.0
+C50321,Douala,Dormant / at risk,110.0,2.0,26700.0
+C50322,Douala,Active traders,7.0,131.0,18581500.0
+C50323,Douala,Remittance receivers,26.0,15.0,1912600.0
+C50324,Yaounde,Active traders,9.0,135.0,20437400.0
+C50325,Yaounde,Remittance receivers,8.0,17.0,3498300.0
+C50326,Douala,Salaried everyday,2.0,42.0,2111900.0
+C50327,Limbe,Active traders,9.0,126.0,18346400.0
+C50328,Douala,Dormant / at risk,183.0,0.0,0.0
+C50329,Douala,Dormant / at risk,284.0,4.0,150200.0
+C50330,Garoua,Salaried everyday,6.0,39.0,2262600.0
+C50331,Bafoussam,Dormant / at risk,18.0,5.0,109600.0
+C50332,Garoua,Active traders,13.0,136.0,19141100.0
+C50333,Buea,Business & SME,2.0,165.0,129448900.0
+C50334,Kribi,Remittance receivers,24.0,13.0,2970800.0
+C50335,Yaounde,Active traders,3.0,130.0,17507700.0
+C50336,Yaounde,Dormant / at risk,79.0,4.0,90900.0
+C50337,Douala,Active traders,2.0,136.0,20488500.0
+C50338,Yaounde,Dormant / at risk,176.0,5.0,128000.0
+C50339,Douala,Dormant / at risk,216.0,2.0,100300.0
+C50340,Douala,Dormant / at risk,89.0,3.0,123400.0
+C50341,Yaounde,Dormant / at risk,584.0,1.0,43300.0
+C50342,Douala,Salaried everyday,26.0,54.0,2613400.0
+C50343,Bafoussam,Business & SME,1.0,173.0,139424100.0
+C50344,Kribi,Remittance receivers,57.0,18.0,4113800.0
+C50345,Yaounde,Active traders,2.0,121.0,18426700.0
+C50346,Bafoussam,Active traders,6.0,146.0,21979100.0
+C50347,Douala,Salaried everyday,2.0,50.0,2801200.0
+C50348,Yaounde,Salaried everyday,8.0,53.0,2670300.0
+C50349,Douala,Remittance receivers,6.0,14.0,2757600.0
+C50350,Douala,Salaried everyday,2.0,61.0,3141400.0
+C50351,Douala,Remittance receivers,21.0,13.0,2469700.0
+C50352,Yaounde,Salaried everyday,6.0,49.0,3126600.0
+C50353,Bamenda,Active traders,4.0,134.0,19687400.0
+C50354,Bamenda,Salaried everyday,4.0,43.0,2824400.0
+C50355,Kribi,Business & SME,2.0,165.0,120966200.0
+C50356,Buea,Salaried everyday,4.0,55.0,2805400.0
+C50357,Bafoussam,Active traders,3.0,132.0,19642100.0
+C50358,Bamenda,Salaried everyday,4.0,63.0,3124900.0
+C50359,Yaounde,Active traders,1.0,126.0,16926900.0
+C50360,Douala,Business & SME,5.0,190.0,140665000.0
+C50361,Bamenda,Salaried everyday,21.0,62.0,3466700.0
+C50362,Yaounde,Remittance receivers,76.0,18.0,4940100.0
+C50363,Limbe,Remittance receivers,5.0,20.0,4090500.0
+C50364,Douala,Dormant / at risk,99.0,6.0,164000.0
+C50365,Limbe,Active traders,3.0,131.0,18834800.0
+C50366,Douala,Dormant / at risk,99.0,4.0,155500.0
+C50367,Douala,Salaried everyday,9.0,40.0,2027500.0
+C50368,Bafoussam,Dormant / at risk,128.0,4.0,197000.0
+C50369,Douala,Salaried everyday,15.0,45.0,2523800.0
+C50370,Yaounde,Active traders,1.0,149.0,22115400.0
+C50371,Yaounde,Salaried everyday,17.0,49.0,2771400.0
+C50372,Douala,Dormant / at risk,208.0,2.0,57300.0
+C50373,Buea,Active traders,6.0,141.0,20394100.0
+C50374,Garoua,Dormant / at risk,239.0,3.0,53100.0
+C50375,Douala,Salaried everyday,22.0,67.0,3368300.0
+C50376,Yaounde,Dormant / at risk,198.0,2.0,108800.0
+C50377,Bamenda,Active traders,6.0,107.0,14941700.0
+C50378,Yaounde,Salaried everyday,23.0,51.0,2407000.0
+C50379,Bafoussam,Business & SME,4.0,178.0,131956400.0
+C50380,Limbe,Salaried everyday,4.0,58.0,3189200.0
+C50381,Garoua,Active traders,4.0,137.0,21169000.0
+C50382,Yaounde,Active traders,3.0,119.0,17463600.0
+C50383,Garoua,Salaried everyday,11.0,55.0,2887100.0
+C50384,Douala,Active traders,1.0,148.0,23082300.0
+C50385,Garoua,Salaried everyday,11.0,52.0,3014500.0
+C50386,Douala,Salaried everyday,11.0,65.0,3627000.0
+C50387,Yaounde,Dormant / at risk,190.0,5.0,132600.0
+C50388,Yaounde,Active traders,1.0,124.0,16726700.0
+C50389,Douala,Salaried everyday,1.0,50.0,2397700.0
+C50390,Garoua,Remittance receivers,15.0,12.0,2534100.0
+C50391,Yaounde,Active traders,14.0,123.0,18113800.0
+C50392,Limbe,Active traders,3.0,132.0,18606000.0
+C50393,Douala,Active traders,6.0,125.0,18010400.0
+C50394,Bafoussam,Business & SME,2.0,187.0,141883900.0
+C50395,Douala,Business & SME,1.0,149.0,121138000.0
+C50396,Douala,Salaried everyday,6.0,39.0,2249600.0
+C50397,Yaounde,Dormant / at risk,34.0,6.0,129800.0
+C50398,Buea,Business & SME,2.0,195.0,143490100.0
+C50399,Yaounde,Business & SME,2.0,192.0,149275300.0
+C50400,Yaounde,Salaried everyday,9.0,56.0,2577800.0
+C50401,Limbe,Salaried everyday,18.0,42.0,2021000.0
+C50402,Douala,Active traders,2.0,137.0,20605500.0
+C50403,Garoua,Salaried everyday,10.0,76.0,3861000.0
+C50404,Bamenda,Salaried everyday,6.0,53.0,2976600.0
+C50405,Bafoussam,Business & SME,3.0,161.0,128994600.0
+C50406,Yaounde,Salaried everyday,6.0,76.0,4292000.0
+C50407,Buea,Remittance receivers,27.0,14.0,3275200.0
+C50408,Kribi,Salaried everyday,2.0,55.0,3061600.0
+C50409,Yaounde,Remittance receivers,9.0,25.0,6748600.0
+C50410,Yaounde,Salaried everyday,8.0,61.0,2972800.0
+C50411,Bamenda,Dormant / at risk,73.0,6.0,160500.0
+C50412,Yaounde,Dormant / at risk,264.0,6.0,141600.0
+C50413,Douala,Business & SME,5.0,185.0,145020600.0
+C50414,Buea,Active traders,11.0,129.0,17243300.0
+C50415,Bafoussam,Salaried everyday,17.0,51.0,2998400.0
+C50416,Yaounde,Remittance receivers,29.0,20.0,4457400.0
+C50417,Yaounde,Active traders,8.0,132.0,19807200.0
+C50418,Bafoussam,Salaried everyday,23.0,46.0,2431200.0
+C50419,Douala,Active traders,4.0,121.0,18063300.0
+C50420,Yaounde,Salaried everyday,4.0,72.0,4460800.0
+C50421,Douala,Active traders,3.0,124.0,19837200.0
+C50422,Yaounde,Business & SME,4.0,170.0,127878400.0
+C50423,Garoua,Dormant / at risk,60.0,3.0,79300.0
+C50424,Douala,Salaried everyday,44.0,47.0,2485500.0
+C50425,Bafoussam,Salaried everyday,1.0,60.0,3725000.0
+C50426,Bamenda,Salaried everyday,7.0,58.0,3471600.0
+C50427,Bamenda,Salaried everyday,12.0,63.0,3442700.0
+C50428,Douala,Dormant / at risk,261.0,4.0,110500.0
+C50429,Garoua,Dormant / at risk,43.0,1.0,22700.0
+C50430,Douala,Business & SME,1.0,179.0,143748400.0
+C50431,Douala,Salaried everyday,9.0,53.0,3100500.0
+C50432,Douala,Salaried everyday,6.0,50.0,3345400.0
+C50433,Yaounde,Dormant / at risk,99.0,2.0,58000.0
+C50434,Bamenda,Salaried everyday,16.0,65.0,3249200.0
+C50435,Bafoussam,Salaried everyday,8.0,54.0,3085800.0
+C50436,Limbe,Remittance receivers,10.0,26.0,5887000.0
+C50437,Yaounde,Salaried everyday,11.0,57.0,3461400.0
+C50438,Douala,Active traders,1.0,152.0,21631500.0
+C50439,Douala,Active traders,2.0,114.0,15935700.0
+C50440,Douala,Remittance receivers,12.0,28.0,6274600.0
+C50441,Bamenda,Active traders,3.0,124.0,17393300.0
+C50442,Bamenda,Dormant / at risk,39.0,6.0,286000.0
+C50443,Yaounde,Active traders,5.0,139.0,18298500.0
+C50444,Douala,Salaried everyday,13.0,52.0,2617000.0
+C50445,Yaounde,Salaried everyday,17.0,51.0,2756000.0
+C50446,Bafoussam,Remittance receivers,27.0,14.0,2662800.0
+C50447,Douala,Salaried everyday,10.0,54.0,2546300.0
+C50448,Yaounde,Business & SME,2.0,180.0,137914600.0
+C50449,Douala,Business & SME,2.0,182.0,145636900.0
+C50450,Bamenda,Dormant / at risk,270.0,2.0,68900.0
+C50451,Yaounde,Salaried everyday,18.0,51.0,2519200.0
+C50452,Yaounde,Salaried everyday,34.0,60.0,3630100.0
+C50453,Yaounde,Business & SME,3.0,174.0,131419200.0
+C50454,Yaounde,Salaried everyday,7.0,50.0,2744400.0
+C50455,Buea,Salaried everyday,5.0,55.0,2951400.0
+C50456,Douala,Dormant / at risk,271.0,3.0,100100.0
+C50457,Douala,Remittance receivers,25.0,17.0,5051700.0
+C50458,Douala,Salaried everyday,2.0,55.0,3053900.0
+C50459,Douala,Salaried everyday,1.0,55.0,2756400.0
+C50460,Bafoussam,Dormant / at risk,124.0,8.0,161100.0
+C50461,Douala,Active traders,2.0,117.0,14520600.0
+C50462,Yaounde,Dormant / at risk,183.0,0.0,0.0
+C50463,Bamenda,Active traders,8.0,128.0,18394400.0
+C50464,Douala,Salaried everyday,5.0,54.0,2808400.0
+C50465,Douala,Salaried everyday,12.0,62.0,3029600.0
+C50466,Yaounde,Active traders,1.0,135.0,21148700.0
+C50467,Yaounde,Business & SME,1.0,157.0,125154500.0
+C50468,Douala,Salaried everyday,15.0,47.0,2717600.0
+C50469,Bafoussam,Active traders,3.0,124.0,17436300.0
+C50470,Douala,Active traders,2.0,133.0,18612900.0
+C50471,Bafoussam,Business & SME,2.0,185.0,160104000.0
+C50472,Yaounde,Salaried everyday,13.0,52.0,2806100.0
+C50473,Garoua,Dormant / at risk,183.0,0.0,0.0
+C50474,Limbe,Salaried everyday,7.0,55.0,3121400.0
+C50475,Bamenda,Dormant / at risk,337.0,4.0,102400.0
+C50476,Yaounde,Dormant / at risk,291.0,3.0,86800.0
+C50477,Yaounde,Dormant / at risk,63.0,3.0,61500.0
+C50478,Bamenda,Salaried everyday,2.0,47.0,2629600.0
+C50479,Yaounde,Dormant / at risk,135.0,3.0,60700.0
+C50480,Yaounde,Salaried everyday,8.0,56.0,3261800.0
+C50481,Douala,Active traders,6.0,148.0,22022700.0
+C50482,Yaounde,Salaried everyday,10.0,56.0,2899000.0
+C50483,Yaounde,Active traders,3.0,118.0,17639500.0
+C50484,Douala,Salaried everyday,1.0,49.0,3024600.0
+C50485,Douala,Dormant / at risk,120.0,3.0,182900.0
+C50486,Douala,Salaried everyday,9.0,50.0,2770900.0
+C50487,Douala,Active traders,1.0,129.0,19333900.0
+C50488,Douala,Dormant / at risk,77.0,1.0,20500.0
+C50489,Douala,Salaried everyday,1.0,60.0,3165400.0
+C50490,Kribi,Active traders,1.0,146.0,21763700.0
+C50491,Douala,Active traders,3.0,131.0,20048500.0
+C50492,Yaounde,Remittance receivers,13.0,21.0,5215600.0
+C50493,Kribi,Business & SME,8.0,160.0,116192800.0
+C50494,Yaounde,Dormant / at risk,59.0,2.0,44300.0
+C50495,Buea,Remittance receivers,20.0,18.0,2920500.0
+C50496,Douala,Active traders,2.0,134.0,20330100.0
+C50497,Limbe,Salaried everyday,4.0,57.0,2954400.0
+C50498,Yaounde,Salaried everyday,8.0,48.0,2668200.0
+C50499,Bafoussam,Salaried everyday,5.0,47.0,2372800.0
+C50500,Douala,Dormant / at risk,39.0,2.0,79300.0
+C50501,Douala,Salaried everyday,10.0,36.0,1532700.0
+C50502,Douala,Dormant / at risk,662.0,2.0,57400.0
+C50503,Douala,Salaried everyday,15.0,58.0,3311600.0
+C50504,Yaounde,Salaried everyday,16.0,54.0,2524400.0
+C50505,Yaounde,Salaried everyday,16.0,47.0,2818900.0
+C50506,Bafoussam,Active traders,16.0,149.0,22314300.0
+C50507,Yaounde,Salaried everyday,18.0,64.0,3725200.0
+C50508,Douala,Active traders,5.0,129.0,19931100.0
+C50509,Yaounde,Remittance receivers,32.0,15.0,2581600.0
+C50510,Douala,Active traders,3.0,118.0,16683800.0
+C50511,Limbe,Active traders,4.0,131.0,18455200.0
+C50512,Bamenda,Dormant / at risk,183.0,0.0,0.0
+C50513,Yaounde,Salaried everyday,9.0,48.0,2402300.0
+C50514,Douala,Active traders,7.0,126.0,19472300.0
+C50515,Yaounde,Dormant / at risk,183.0,0.0,0.0
+C50516,Douala,Active traders,2.0,141.0,18323700.0
+C50517,Kribi,Active traders,2.0,145.0,20911500.0
+C50518,Yaounde,Active traders,7.0,152.0,21649600.0
+C50519,Bafoussam,Salaried everyday,15.0,51.0,2567000.0
+C50520,Douala,Remittance receivers,25.0,23.0,4079800.0
+C50521,Yaounde,Dormant / at risk,362.0,6.0,296000.0
+C50522,Douala,Dormant / at risk,401.0,1.0,19400.0
+C50523,Yaounde,Active traders,4.0,155.0,21435600.0
+C50524,Kribi,Active traders,3.0,138.0,18706400.0
+C50525,Yaounde,Business & SME,8.0,188.0,142869800.0
+C50526,Bafoussam,Salaried everyday,11.0,5.0,90200.0
+C50527,Douala,Dormant / at risk,240.0,4.0,144400.0
+C50528,Douala,Salaried everyday,8.0,53.0,3190400.0
+C50529,Douala,Dormant / at risk,163.0,4.0,166700.0
+C50530,Douala,Remittance receivers,46.0,17.0,3779200.0
+C50531,Douala,Dormant / at risk,45.0,2.0,42500.0
+C50532,Bafoussam,Salaried everyday,1.0,67.0,3712000.0
+C50533,Yaounde,Dormant / at risk,230.0,1.0,7800.0
+C50534,Yaounde,Remittance receivers,94.0,22.0,5234900.0
+C50535,Yaounde,Salaried everyday,22.0,55.0,3051300.0
+C50536,Yaounde,Active traders,9.0,142.0,20337400.0
+C50537,Buea,Salaried everyday,3.0,75.0,3898200.0
+C50538,Yaounde,Remittance receivers,14.0,18.0,4283600.0
+C50539,Buea,Active traders,3.0,133.0,17841800.0
+C50540,Garoua,Active traders,2.0,127.0,17159400.0
+C50541,Bafoussam,Dormant / at risk,89.0,2.0,70800.0
+C50542,Yaounde,Remittance receivers,9.0,18.0,3603900.0
+C50543,Garoua,Salaried everyday,6.0,64.0,3221400.0
+C50544,Bafoussam,Remittance receivers,14.0,17.0,4220200.0
+C50545,Bamenda,Active traders,4.0,132.0,18110600.0
+C50546,Douala,Salaried everyday,3.0,54.0,2761300.0
+C50547,Yaounde,Salaried everyday,8.0,48.0,2462900.0
+C50548,Bafoussam,Active traders,4.0,124.0,19696200.0
+C50549,Douala,Dormant / at risk,142.0,5.0,137200.0
+C50550,Yaounde,Dormant / at risk,188.0,2.0,35800.0
+C50551,Yaounde,Salaried everyday,8.0,56.0,3171000.0
+C50552,Douala,Active traders,1.0,144.0,19043000.0
+C50553,Douala,Dormant / at risk,37.0,4.0,128700.0
+C50554,Bamenda,Business & SME,2.0,170.0,139792400.0
+C50555,Douala,Dormant / at risk,168.0,3.0,81700.0
+C50556,Douala,Active traders,5.0,146.0,22601600.0
+C50557,Limbe,Salaried everyday,17.0,63.0,3375000.0
+C50558,Bamenda,Active traders,6.0,133.0,21502600.0
+C50559,Yaounde,Active traders,2.0,121.0,19801300.0
+C50560,Bamenda,Dormant / at risk,22.0,2.0,42800.0
+C50561,Douala,Active traders,5.0,133.0,19624000.0
+C50562,Bafoussam,Salaried everyday,1.0,50.0,2775100.0
+C50563,Yaounde,Remittance receivers,39.0,19.0,6690000.0
+C50564,Douala,Active traders,1.0,129.0,18941600.0
+C50565,Douala,Active traders,3.0,114.0,16154600.0
+C50566,Yaounde,Dormant / at risk,122.0,4.0,58500.0
+C50567,Douala,Business & SME,4.0,171.0,137481700.0
+C50568,Bamenda,Business & SME,6.0,170.0,128587200.0
+C50569,Limbe,Dormant / at risk,151.0,3.0,49400.0
+C50570,Buea,Remittance receivers,25.0,19.0,3015000.0
+C50571,Yaounde,Dormant / at risk,183.0,0.0,0.0
+C50572,Douala,Business & SME,2.0,188.0,141601400.0
+C50573,Douala,Active traders,8.0,151.0,21680800.0
+C50574,Yaounde,Salaried everyday,26.0,48.0,2895500.0
+C50575,Douala,Salaried everyday,14.0,60.0,3612000.0
+C50576,Douala,Active traders,1.0,156.0,20079800.0
+C50577,Bafoussam,Salaried everyday,5.0,52.0,2795000.0
+C50578,Douala,Salaried everyday,6.0,58.0,2929000.0
+C50579,Yaounde,Remittance receivers,1.0,12.0,2344400.0
+C50580,Bamenda,Business & SME,8.0,176.0,132398700.0
+C50581,Douala,Salaried everyday,11.0,52.0,2758600.0
+C50582,Yaounde,Salaried everyday,3.0,44.0,2154600.0
+C50583,Bamenda,Business & SME,3.0,163.0,115700800.0
+C50584,Yaounde,Active traders,5.0,149.0,21306900.0
+C50585,Douala,Active traders,8.0,130.0,19392900.0
+C50586,Douala,Salaried everyday,11.0,50.0,2997400.0
+C50587,Limbe,Dormant / at risk,114.0,1.0,19600.0
+C50588,Yaounde,Salaried everyday,7.0,47.0,2056800.0
+C50589,Douala,Active traders,10.0,126.0,18414100.0
+C50590,Douala,Active traders,4.0,121.0,17293600.0
+C50591,Douala,Active traders,5.0,119.0,17663200.0
+C50592,Garoua,Dormant / at risk,206.0,3.0,71900.0
+C50593,Douala,Salaried everyday,6.0,56.0,3094400.0
+C50594,Bafoussam,Salaried everyday,6.0,52.0,3359900.0
+C50595,Limbe,Salaried everyday,8.0,57.0,3015600.0
+C50596,Yaounde,Remittance receivers,26.0,22.0,5580800.0
+C50597,Yaounde,Active traders,5.0,119.0,16218900.0
+C50598,Douala,Dormant / at risk,185.0,1.0,18000.0
+C50599,Douala,Salaried everyday,3.0,58.0,2944900.0
+C50600,Yaounde,Active traders,5.0,135.0,18154100.0
+C50601,Bafoussam,Remittance receivers,11.0,21.0,5251800.0
+C50602,Yaounde,Active traders,4.0,131.0,17175800.0
+C50603,Garoua,Active traders,15.0,126.0,16851800.0
+C50604,Bamenda,Dormant / at risk,60.0,5.0,120600.0
+C50605,Yaounde,Active traders,2.0,143.0,19971400.0
+C50606,Yaounde,Dormant / at risk,373.0,2.0,81900.0
+C50607,Yaounde,Salaried everyday,6.0,50.0,2475100.0
+C50608,Yaounde,Active traders,2.0,128.0,17137000.0
+C50609,Yaounde,Business & SME,2.0,185.0,140225700.0
+C50610,Douala,Dormant / at risk,15.0,6.0,183800.0
+C50611,Douala,Salaried everyday,11.0,49.0,2226700.0
+C50612,Kribi,Dormant / at risk,133.0,3.0,51000.0
+C50613,Douala,Business & SME,1.0,177.0,139607900.0
+C50614,Douala,Dormant / at risk,351.0,4.0,79600.0
+C50615,Douala,Business & SME,6.0,172.0,136864700.0
+C50616,Yaounde,Active traders,2.0,119.0,17137300.0
+C50617,Yaounde,Remittance receivers,18.0,16.0,3499900.0
+C50618,Douala,Salaried everyday,5.0,48.0,2487300.0
+C50619,Bamenda,Salaried everyday,4.0,58.0,2941300.0
+C50620,Yaounde,Remittance receivers,6.0,18.0,3046300.0
+C50621,Douala,Remittance receivers,2.0,5.0,157300.0
+C50622,Yaounde,Dormant / at risk,141.0,2.0,31600.0
+C50623,Yaounde,Active traders,2.0,122.0,17079200.0
+C50624,Yaounde,Remittance receivers,30.0,15.0,2961900.0
+C50625,Douala,Remittance receivers,52.0,21.0,4466300.0
+C50626,Yaounde,Salaried everyday,5.0,62.0,3524500.0
+C50627,Yaounde,Remittance receivers,53.0,11.0,2983700.0
+C50628,Douala,Dormant / at risk,385.0,1.0,10100.0
+C50629,Yaounde,Active traders,2.0,116.0,18021300.0
+C50630,Bafoussam,Salaried everyday,20.0,46.0,2286300.0
+C50631,Kribi,Active traders,4.0,135.0,17448900.0
+C50632,Yaounde,Dormant / at risk,143.0,7.0,155800.0
+C50633,Yaounde,Business & SME,1.0,185.0,153399800.0
+C50634,Douala,Dormant / at risk,68.0,5.0,140400.0
+C50635,Yaounde,Dormant / at risk,178.0,3.0,106600.0
+C50636,Buea,Remittance receivers,24.0,21.0,4877700.0
+C50637,Douala,Remittance receivers,32.0,18.0,3534700.0
+C50638,Yaounde,Salaried everyday,9.0,48.0,2501200.0
+C50639,Limbe,Salaried everyday,16.0,57.0,2612600.0
+C50640,Bafoussam,Dormant / at risk,183.0,0.0,0.0
+C50641,Yaounde,Active traders,8.0,134.0,19440700.0
+C50642,Yaounde,Salaried everyday,6.0,59.0,3488500.0
+C50643,Douala,Salaried everyday,3.0,50.0,2683600.0
+C50644,Yaounde,Salaried everyday,23.0,57.0,2748600.0
+C50645,Yaounde,Active traders,7.0,119.0,15102100.0
+C50646,Douala,Dormant / at risk,106.0,2.0,52200.0
+C50647,Yaounde,Active traders,3.0,130.0,18723200.0
+C50648,Yaounde,Remittance receivers,30.0,19.0,5220900.0
+C50649,Bamenda,Salaried everyday,6.0,54.0,2870100.0
+C50650,Yaounde,Dormant / at risk,89.0,9.0,320700.0
+C50651,Douala,Dormant / at risk,148.0,3.0,88000.0
+C50652,Yaounde,Active traders,5.0,130.0,18816900.0
+C50653,Yaounde,Active traders,3.0,113.0,15075900.0
+C50654,Yaounde,Dormant / at risk,231.0,1.0,10000.0
+C50655,Yaounde,Salaried everyday,5.0,62.0,3641200.0
+C50656,Yaounde,Dormant / at risk,51.0,5.0,166900.0
+C50657,Bafoussam,Dormant / at risk,173.0,5.0,136100.0
+C50658,Limbe,Dormant / at risk,226.0,1.0,12300.0
+C50659,Yaounde,Dormant / at risk,262.0,5.0,136700.0
+C50660,Bafoussam,Active traders,2.0,136.0,18989600.0
+C50661,Douala,Business & SME,2.0,163.0,143362300.0
+C50662,Yaounde,Active traders,5.0,129.0,21481200.0
+C50663,Douala,Salaried everyday,16.0,51.0,2769100.0
+C50664,Yaounde,Dormant / at risk,184.0,1.0,66600.0
+C50665,Douala,Salaried everyday,8.0,39.0,1588000.0
+C50666,Douala,Salaried everyday,13.0,57.0,3075000.0
+C50667,Limbe,Dormant / at risk,230.0,3.0,113800.0
+C50668,Yaounde,Dormant / at risk,136.0,1.0,30700.0
+C50669,Douala,Salaried everyday,18.0,51.0,2364800.0
+C50670,Douala,Dormant / at risk,99.0,4.0,148100.0
+C50671,Bafoussam,Dormant / at risk,183.0,0.0,0.0
+C50672,Yaounde,Remittance receivers,11.0,15.0,2458500.0
+C50673,Yaounde,Active traders,6.0,140.0,19532000.0
+C50674,Douala,Active traders,1.0,142.0,22064600.0
+C50675,Limbe,Salaried everyday,13.0,59.0,3397800.0
+C50676,Douala,Active traders,1.0,142.0,20612400.0
+C50677,Douala,Active traders,2.0,149.0,21141800.0
+C50678,Yaounde,Salaried everyday,9.0,70.0,3695400.0
+C50679,Limbe,Salaried everyday,17.0,61.0,3384800.0
+C50680,Douala,Salaried everyday,5.0,47.0,2756100.0
+C50681,Douala,Active traders,2.0,130.0,20029800.0
+C50682,Douala,Remittance receivers,34.0,21.0,4879400.0
+C50683,Buea,Active traders,1.0,128.0,18160000.0
+C50684,Yaounde,Active traders,4.0,138.0,18257900.0
+C50685,Bamenda,Remittance receivers,19.0,19.0,3309900.0
+C50686,Kribi,Dormant / at risk,171.0,1.0,8600.0
+C50687,Garoua,Active traders,6.0,128.0,19433000.0
+C50688,Bafoussam,Business & SME,2.0,182.0,146580600.0
+C50689,Douala,Dormant / at risk,28.0,4.0,129500.0
+C50690,Douala,Salaried everyday,1.0,46.0,2290800.0
+C50691,Douala,Business & SME,2.0,180.0,137563800.0
+C50692,Douala,Remittance receivers,5.0,26.0,5625400.0
+C50693,Garoua,Active traders,5.0,123.0,18940400.0
+C50694,Bamenda,Remittance receivers,32.0,21.0,5512600.0
+C50695,Bafoussam,Dormant / at risk,222.0,4.0,68000.0
+C50696,Yaounde,Remittance receivers,75.0,23.0,3936000.0
+C50697,Yaounde,Active traders,4.0,135.0,20443300.0
+C50698,Yaounde,Remittance receivers,22.0,27.0,4879600.0
+C50699,Douala,Remittance receivers,47.0,13.0,2796400.0
+C50700,Kribi,Active traders,6.0,126.0,16850400.0
+C50701,Douala,Salaried everyday,6.0,48.0,2817800.0
+C50702,Douala,Dormant / at risk,29.0,6.0,133100.0
+C50703,Yaounde,Active traders,6.0,137.0,19390300.0
+C50704,Douala,Salaried everyday,4.0,54.0,2352300.0
+C50705,Yaounde,Salaried everyday,1.0,59.0,3115500.0
+C50706,Garoua,Active traders,4.0,117.0,16433200.0
+C50707,Yaounde,Active traders,2.0,125.0,16036500.0
+C50708,Douala,Active traders,9.0,124.0,16821600.0
+C50709,Yaounde,Active traders,14.0,133.0,19590500.0
+C50710,Douala,Salaried everyday,5.0,67.0,4019600.0
+C50711,Yaounde,Dormant / at risk,47.0,3.0,87400.0
+C50712,Limbe,Salaried everyday,13.0,61.0,2873800.0
+C50713,Douala,Dormant / at risk,242.0,3.0,64100.0
+C50714,Garoua,Salaried everyday,8.0,52.0,2871500.0
+C50715,Limbe,Active traders,1.0,136.0,18998000.0
+C50716,Kribi,Remittance receivers,4.0,21.0,3834100.0
+C50717,Douala,Business & SME,6.0,178.0,160376600.0
+C50718,Douala,Remittance receivers,36.0,11.0,2717200.0
+C50719,Douala,Salaried everyday,17.0,48.0,2592400.0
+C50720,Yaounde,Dormant / at risk,110.0,2.0,25300.0
+C50721,Yaounde,Business & SME,5.0,178.0,130404300.0
+C50722,Garoua,Dormant / at risk,332.0,3.0,88200.0
+C50723,Douala,Dormant / at risk,128.0,4.0,203800.0
+C50724,Yaounde,Remittance receivers,31.0,14.0,2168000.0
+C50725,Garoua,Dormant / at risk,15.0,3.0,89500.0
+C50726,Bafoussam,Dormant / at risk,212.0,3.0,96600.0
+C50727,Yaounde,Remittance receivers,12.0,20.0,3972400.0
+C50728,Douala,Business & SME,2.0,171.0,126455400.0
+C50729,Yaounde,Active traders,9.0,131.0,20334600.0
+C50730,Douala,Active traders,3.0,133.0,19867800.0
+C50731,Douala,Business & SME,10.0,177.0,140626000.0
+C50732,Garoua,Business & SME,3.0,198.0,153100600.0
+C50733,Douala,Salaried everyday,2.0,47.0,2869100.0
+C50734,Garoua,Salaried everyday,3.0,49.0,2326500.0
+C50735,Douala,Active traders,2.0,132.0,18302100.0
+C50736,Douala,Salaried everyday,18.0,60.0,2705500.0
+C50737,Douala,Business & SME,1.0,172.0,119869100.0
+C50738,Douala,Dormant / at risk,106.0,5.0,124600.0
+C50739,Yaounde,Salaried everyday,23.0,62.0,3002000.0
+C50740,Yaounde,Dormant / at risk,187.0,2.0,44300.0
+C50741,Buea,Active traders,2.0,122.0,17934900.0
+C50742,Bafoussam,Remittance receivers,52.0,17.0,3841100.0
+C50743,Yaounde,Salaried everyday,5.0,54.0,2860600.0
+C50744,Yaounde,Business & SME,1.0,170.0,129466700.0
+C50745,Douala,Active traders,1.0,120.0,17981200.0
+C50746,Bafoussam,Dormant / at risk,285.0,1.0,17900.0
+C50747,Yaounde,Salaried everyday,42.0,39.0,2044100.0
+C50748,Yaounde,Active traders,2.0,129.0,19329200.0
+C50749,Douala,Dormant / at risk,44.0,4.0,138300.0
+C50750,Buea,Business & SME,3.0,184.0,135940300.0
+C50751,Buea,Salaried everyday,7.0,61.0,3118100.0
+C50752,Bamenda,Dormant / at risk,556.0,5.0,140600.0
+C50753,Douala,Salaried everyday,10.0,66.0,3800100.0
+C50754,Yaounde,Salaried everyday,16.0,46.0,2531300.0
+C50755,Douala,Salaried everyday,8.0,77.0,3877800.0
+C50756,Yaounde,Remittance receivers,67.0,22.0,5405900.0
+C50757,Douala,Dormant / at risk,98.0,4.0,129200.0
+C50758,Douala,Dormant / at risk,262.0,3.0,93700.0
+C50759,Yaounde,Remittance receivers,8.0,24.0,5086800.0
+C50760,Buea,Dormant / at risk,234.0,1.0,7500.0
+C50761,Garoua,Dormant / at risk,87.0,5.0,168000.0
+C50762,Bafoussam,Active traders,6.0,137.0,20517400.0
+C50763,Douala,Business & SME,3.0,167.0,139347700.0
+C50764,Yaounde,Dormant / at risk,24.0,3.0,72200.0
+C50765,Limbe,Active traders,2.0,136.0,19862400.0
+C50766,Douala,Salaried everyday,11.0,65.0,3302700.0
+C50767,Douala,Dormant / at risk,29.0,3.0,111500.0
+C50768,Douala,Salaried everyday,29.0,53.0,3156900.0
+C50769,Yaounde,Active traders,7.0,152.0,25004200.0
+C50770,Limbe,Dormant / at risk,159.0,3.0,99000.0
+C50771,Kribi,Remittance receivers,36.0,23.0,5147900.0
+C50772,Douala,Business & SME,2.0,184.0,150132700.0
+C50773,Yaounde,Active traders,5.0,140.0,18664700.0
+C50774,Yaounde,Salaried everyday,5.0,50.0,2898300.0
+C50775,Bafoussam,Active traders,4.0,144.0,18704900.0
+C50776,Buea,Remittance receivers,7.0,18.0,3847200.0
+C50777,Bamenda,Active traders,1.0,127.0,19137300.0
+C50778,Yaounde,Remittance receivers,72.0,12.0,2521800.0
+C50779,Douala,Dormant / at risk,628.0,1.0,11000.0
+C50780,Limbe,Business & SME,3.0,175.0,134528800.0
+C50781,Limbe,Remittance receivers,28.0,31.0,8439300.0
+C50782,Bafoussam,Dormant / at risk,74.0,4.0,158400.0
+C50783,Buea,Active traders,5.0,108.0,15569900.0
+C50784,Yaounde,Salaried everyday,18.0,61.0,3263000.0
+C50785,Yaounde,Remittance receivers,79.0,13.0,2615100.0
+C50786,Kribi,Dormant / at risk,80.0,8.0,294800.0
+C50787,Yaounde,Dormant / at risk,298.0,3.0,64200.0
+C50788,Yaounde,Salaried everyday,12.0,50.0,2589800.0
+C50789,Douala,Active traders,3.0,121.0,17771000.0
+C50790,Douala,Salaried everyday,2.0,56.0,3638200.0
+C50791,Yaounde,Active traders,8.0,119.0,15148200.0
+C50792,Bamenda,Active traders,5.0,141.0,20826500.0
+C50793,Bamenda,Salaried everyday,5.0,57.0,2966300.0
+C50794,Douala,Dormant / at risk,336.0,1.0,7500.0
+C50795,Douala,Remittance receivers,21.0,13.0,2941300.0
+C50796,Garoua,Active traders,3.0,130.0,17582000.0
+C50797,Garoua,Remittance receivers,22.0,12.0,3131100.0
+C50798,Douala,Salaried everyday,10.0,57.0,2990000.0
+C50799,Garoua,Salaried everyday,7.0,56.0,3326000.0
+C50800,Bamenda,Remittance receivers,19.0,12.0,3245500.0
+C50801,Yaounde,Business & SME,3.0,174.0,134723200.0
+C50802,Yaounde,Remittance receivers,38.0,18.0,4538800.0
+C50803,Douala,Active traders,3.0,123.0,17912800.0
+C50804,Douala,Salaried everyday,5.0,54.0,2857600.0
+C50805,Douala,Active traders,3.0,131.0,18689800.0
+C50806,Yaounde,Remittance receivers,44.0,24.0,6466900.0
+C50807,Bamenda,Dormant / at risk,57.0,4.0,101300.0
+C50808,Limbe,Dormant / at risk,19.0,4.0,118700.0
+C50809,Buea,Dormant / at risk,220.0,3.0,81500.0
+C50810,Douala,Salaried everyday,8.0,58.0,3464900.0
+C50811,Buea,Dormant / at risk,66.0,2.0,37000.0
+C50812,Douala,Dormant / at risk,161.0,2.0,67000.0
+C50813,Douala,Salaried everyday,6.0,52.0,2475900.0
+C50814,Douala,Salaried everyday,9.0,53.0,3167900.0
+C50815,Douala,Salaried everyday,1.0,60.0,2936800.0
+C50816,Garoua,Remittance receivers,49.0,22.0,4043900.0
+C50817,Yaounde,Dormant / at risk,182.0,4.0,70500.0
+C50818,Douala,Salaried everyday,1.0,51.0,2711900.0
+C50819,Yaounde,Dormant / at risk,202.0,4.0,184600.0
+C50820,Limbe,Salaried everyday,15.0,64.0,3681700.0
+C50821,Douala,Remittance receivers,23.0,18.0,3954700.0
+C50822,Garoua,Salaried everyday,3.0,66.0,3751200.0
+C50823,Bamenda,Remittance receivers,23.0,23.0,5722700.0
+C50824,Yaounde,Salaried everyday,6.0,59.0,3142300.0
+C50825,Bamenda,Active traders,7.0,147.0,20170200.0
+C50826,Yaounde,Salaried everyday,12.0,53.0,2604100.0
+C50827,Bafoussam,Business & SME,4.0,205.0,144821000.0
+C50828,Yaounde,Dormant / at risk,786.0,4.0,74100.0
+C50829,Yaounde,Salaried everyday,6.0,52.0,3079900.0
+C50830,Douala,Dormant / at risk,83.0,6.0,241500.0
+C50831,Douala,Active traders,2.0,131.0,18966300.0
+C50832,Kribi,Active traders,3.0,153.0,21744500.0
+C50833,Yaounde,Salaried everyday,1.0,56.0,2635300.0
+C50834,Yaounde,Salaried everyday,19.0,45.0,2189900.0
+C50835,Douala,Salaried everyday,10.0,48.0,2481200.0
+C50836,Yaounde,Dormant / at risk,142.0,8.0,186700.0
+C50837,Douala,Salaried everyday,7.0,48.0,2476800.0
+C50838,Yaounde,Business & SME,2.0,161.0,133105000.0
+C50839,Kribi,Business & SME,2.0,167.0,120342800.0
+C50840,Bamenda,Active traders,5.0,119.0,15943400.0
+C50841,Yaounde,Active traders,15.0,129.0,17835600.0
+C50842,Yaounde,Salaried everyday,12.0,62.0,3429100.0
+C50843,Douala,Salaried everyday,9.0,59.0,3181600.0
+C50844,Bafoussam,Business & SME,1.0,192.0,144184900.0
+C50845,Douala,Dormant / at risk,20.0,4.0,95200.0
+C50846,Garoua,Active traders,1.0,129.0,19190800.0
+C50847,Limbe,Active traders,3.0,115.0,16677900.0
+C50848,Bafoussam,Dormant / at risk,87.0,5.0,113500.0
+C50849,Douala,Salaried everyday,9.0,53.0,2829600.0
+C50850,Yaounde,Active traders,2.0,134.0,18513900.0
+C50851,Douala,Dormant / at risk,85.0,3.0,46400.0
+C50852,Yaounde,Active traders,4.0,144.0,20427300.0
+C50853,Douala,Salaried everyday,5.0,53.0,2593500.0
+C50854,Yaounde,Active traders,1.0,146.0,18725300.0
+C50855,Douala,Active traders,1.0,134.0,18871800.0
+C50856,Douala,Dormant / at risk,25.0,6.0,157500.0
+C50857,Limbe,Remittance receivers,19.0,16.0,2646500.0
+C50858,Douala,Salaried everyday,14.0,56.0,3060500.0
+C50859,Kribi,Active traders,2.0,116.0,16332300.0
+C50860,Douala,Business & SME,1.0,180.0,140640100.0
+C50861,Yaounde,Business & SME,1.0,178.0,133352700.0
+C50862,Yaounde,Salaried everyday,11.0,64.0,3583800.0
+C50863,Bamenda,Active traders,11.0,133.0,18220200.0
+C50864,Limbe,Remittance receivers,6.0,20.0,3101300.0
+C50865,Yaounde,Salaried everyday,1.0,56.0,3370300.0
+C50866,Bafoussam,Remittance receivers,34.0,21.0,3605800.0
+C50867,Douala,Salaried everyday,3.0,55.0,2693500.0
+C50868,Douala,Salaried everyday,12.0,56.0,2616000.0
+C50869,Yaounde,Active traders,2.0,113.0,16219800.0
+C50870,Yaounde,Remittance receivers,23.0,23.0,5512900.0
+C50871,Yaounde,Business & SME,1.0,181.0,153341000.0
+C50872,Yaounde,Business & SME,4.0,180.0,136520700.0
+C50873,Yaounde,Salaried everyday,4.0,60.0,3081200.0
+C50874,Douala,Active traders,2.0,149.0,21673200.0
+C50875,Yaounde,Active traders,3.0,129.0,17901200.0
+C50876,Yaounde,Salaried everyday,7.0,60.0,2974000.0
+C50877,Kribi,Remittance receivers,33.0,17.0,4420400.0
+C50878,Douala,Salaried everyday,4.0,54.0,3279400.0
+C50879,Douala,Active traders,2.0,151.0,22643300.0
+C50880,Douala,Active traders,1.0,134.0,17736700.0
+C50881,Bamenda,Business & SME,2.0,177.0,142592200.0
+C50882,Douala,Dormant / at risk,264.0,1.0,38200.0
+C50883,Yaounde,Remittance receivers,11.0,22.0,5037000.0
+C50884,Bafoussam,Salaried everyday,7.0,60.0,3297100.0
+C50885,Douala,Salaried everyday,8.0,60.0,2616500.0
+C50886,Garoua,Active traders,2.0,159.0,24878700.0
+C50887,Limbe,Active traders,3.0,120.0,19042900.0
+C50888,Douala,Remittance receivers,38.0,23.0,5560500.0
+C50889,Yaounde,Active traders,9.0,124.0,16076500.0
+C50890,Yaounde,Active traders,6.0,119.0,18792300.0
+C50891,Yaounde,Business & SME,1.0,191.0,160386700.0
+C50892,Buea,Active traders,4.0,144.0,19382100.0
+C50893,Kribi,Dormant / at risk,40.0,5.0,146800.0
+C50894,Yaounde,Remittance receivers,30.0,21.0,3678600.0
+C50895,Bafoussam,Remittance receivers,28.0,14.0,2210000.0
+C50896,Douala,Dormant / at risk,127.0,2.0,57600.0
+C50897,Bafoussam,Business & SME,4.0,185.0,145697500.0
+C50898,Douala,Business & SME,4.0,175.0,135659700.0
+C50899,Yaounde,Remittance receivers,10.0,15.0,4217500.0
+C50900,Kribi,Business & SME,2.0,197.0,146038100.0
+C50901,Douala,Dormant / at risk,159.0,1.0,29600.0
+C50902,Garoua,Active traders,3.0,146.0,18837200.0
+C50903,Douala,Active traders,8.0,132.0,18382400.0
+C50904,Garoua,Salaried everyday,9.0,56.0,2726400.0
+C50905,Douala,Dormant / at risk,63.0,4.0,159300.0
+C50906,Douala,Salaried everyday,11.0,57.0,3240400.0
+C50907,Douala,Dormant / at risk,64.0,3.0,101500.0
+C50908,Bamenda,Active traders,5.0,112.0,17259200.0
+C50909,Yaounde,Dormant / at risk,33.0,5.0,131000.0
+C50910,Douala,Salaried everyday,8.0,52.0,2741800.0
+C50911,Bamenda,Salaried everyday,6.0,64.0,3290900.0
+C50912,Bafoussam,Remittance receivers,35.0,18.0,3605900.0
+C50913,Douala,Active traders,3.0,136.0,18716800.0
+C50914,Yaounde,Active traders,3.0,133.0,20463400.0
+C50915,Yaounde,Salaried everyday,9.0,57.0,2991900.0
+C50916,Buea,Salaried everyday,8.0,43.0,2442300.0
+C50917,Buea,Dormant / at risk,24.0,3.0,77100.0
+C50918,Yaounde,Active traders,1.0,151.0,22616600.0
+C50919,Yaounde,Remittance receivers,78.0,10.0,2118700.0
+C50920,Yaounde,Active traders,2.0,127.0,16817600.0
+C50921,Douala,Active traders,1.0,117.0,18248800.0
+C50922,Bamenda,Dormant / at risk,226.0,2.0,44400.0
+C50923,Bafoussam,Dormant / at risk,59.0,3.0,63700.0
+C50924,Douala,Active traders,1.0,138.0,23062600.0
+C50925,Garoua,Business & SME,4.0,188.0,145979100.0
+C50926,Limbe,Salaried everyday,2.0,52.0,2532000.0
+C50927,Yaounde,Salaried everyday,9.0,53.0,2826000.0
+C50928,Douala,Active traders,3.0,143.0,21449900.0
+C50929,Douala,Active traders,2.0,133.0,20186800.0
+C50930,Garoua,Salaried everyday,5.0,72.0,4017700.0
+C50931,Douala,Remittance receivers,12.0,16.0,4176800.0
+C50932,Buea,Salaried everyday,4.0,48.0,2869300.0
+C50933,Yaounde,Dormant / at risk,358.0,2.0,66400.0
+C50934,Douala,Salaried everyday,2.0,46.0,2414500.0
+C50935,Kribi,Remittance receivers,44.0,16.0,3460200.0
+C50936,Buea,Active traders,2.0,94.0,13592700.0
+C50937,Yaounde,Remittance receivers,78.0,11.0,2413000.0
+C50938,Douala,Active traders,3.0,128.0,20342400.0
+C50939,Bafoussam,Active traders,1.0,145.0,20388900.0
+C50940,Yaounde,Business & SME,1.0,179.0,138433000.0
+C50941,Garoua,Dormant / at risk,171.0,2.0,32800.0
+C50942,Yaounde,Business & SME,7.0,192.0,168239100.0
+C50943,Yaounde,Salaried everyday,2.0,51.0,2814400.0
+C50944,Yaounde,Salaried everyday,7.0,45.0,2613700.0
+C50945,Douala,Salaried everyday,5.0,62.0,3086900.0
+C50946,Douala,Active traders,2.0,131.0,18226000.0
+C50947,Yaounde,Salaried everyday,18.0,50.0,2798600.0
+C50948,Bafoussam,Dormant / at risk,69.0,2.0,62100.0
+C50949,Kribi,Salaried everyday,50.0,40.0,2077700.0
+C50950,Buea,Active traders,4.0,117.0,15115800.0
+C50951,Douala,Salaried everyday,9.0,63.0,3708000.0
+C50952,Garoua,Salaried everyday,5.0,54.0,3056700.0
+C50953,Douala,Active traders,4.0,145.0,22330900.0
+C50954,Buea,Active traders,2.0,137.0,19032500.0
+C50955,Douala,Salaried everyday,7.0,47.0,3158400.0
+C50956,Yaounde,Remittance receivers,2.0,17.0,2690200.0
+C50957,Douala,Dormant / at risk,105.0,1.0,24600.0
+C50958,Yaounde,Salaried everyday,2.0,50.0,2576900.0
+C50959,Limbe,Salaried everyday,3.0,52.0,2322400.0
+C50960,Buea,Remittance receivers,13.0,11.0,2173200.0
+C50961,Yaounde,Active traders,1.0,144.0,20172400.0
+C50962,Douala,Salaried everyday,12.0,58.0,3127900.0
+C50963,Yaounde,Salaried everyday,5.0,51.0,3031300.0
+C50964,Bamenda,Dormant / at risk,300.0,4.0,110700.0
+C50965,Buea,Remittance receivers,4.0,14.0,1982300.0
+C50966,Bamenda,Active traders,4.0,123.0,19478100.0
+C50967,Buea,Salaried everyday,5.0,44.0,2280500.0
+C50968,Bamenda,Dormant / at risk,144.0,5.0,207700.0
+C50969,Yaounde,Active traders,4.0,118.0,18063000.0
+C50970,Kribi,Salaried everyday,5.0,44.0,2336500.0
+C50971,Douala,Remittance receivers,58.0,14.0,2949400.0
+C50972,Yaounde,Dormant / at risk,99.0,3.0,100400.0
+C50973,Yaounde,Salaried everyday,23.0,63.0,3360600.0
+C50974,Yaounde,Active traders,3.0,150.0,20649300.0
+C50975,Bafoussam,Active traders,3.0,142.0,19869000.0
+C50976,Yaounde,Dormant / at risk,157.0,5.0,205700.0
+C50977,Douala,Salaried everyday,6.0,69.0,3567200.0
+C50978,Garoua,Salaried everyday,12.0,56.0,2857300.0
+C50979,Bafoussam,Business & SME,1.0,158.0,119842200.0
+C50980,Douala,Dormant / at risk,135.0,3.0,78900.0
+C50981,Bafoussam,Business & SME,5.0,181.0,129137900.0
+C50982,Douala,Active traders,4.0,141.0,19931900.0
+C50983,Yaounde,Salaried everyday,4.0,49.0,2783400.0
+C50984,Yaounde,Salaried everyday,10.0,51.0,2522900.0
+C50985,Douala,Remittance receivers,3.0,17.0,3830700.0
+C50986,Yaounde,Salaried everyday,27.0,66.0,4027100.0
+C50987,Douala,Dormant / at risk,362.0,6.0,109800.0
+C50988,Bamenda,Dormant / at risk,144.0,7.0,196000.0
+C50989,Douala,Business & SME,2.0,192.0,153423300.0
+C50990,Douala,Salaried everyday,22.0,59.0,2955400.0
+C50991,Douala,Dormant / at risk,119.0,4.0,145300.0
+C50992,Bafoussam,Remittance receivers,11.0,26.0,5585600.0
+C50993,Limbe,Remittance receivers,53.0,24.0,6259900.0
+C50994,Yaounde,Salaried everyday,7.0,55.0,3355600.0
+C50995,Limbe,Business & SME,3.0,186.0,140954300.0
+C50996,Yaounde,Dormant / at risk,61.0,4.0,180900.0
+C50997,Garoua,Salaried everyday,20.0,65.0,3752800.0
+C50998,Yaounde,Salaried everyday,4.0,52.0,2874300.0
+C50999,Buea,Active traders,7.0,110.0,16409800.0
+C51000,Douala,Dormant / at risk,183.0,0.0,0.0
+C51001,Yaounde,Salaried everyday,3.0,56.0,2976900.0
+C51002,Douala,Remittance receivers,21.0,16.0,3380400.0
+C51003,Douala,Active traders,14.0,134.0,18890000.0
+C51004,Yaounde,Remittance receivers,14.0,15.0,3026600.0
+C51005,Douala,Salaried everyday,11.0,52.0,2494700.0
+C51006,Buea,Dormant / at risk,86.0,5.0,132800.0
+C51007,Douala,Salaried everyday,17.0,59.0,3190900.0
+C51008,Douala,Dormant / at risk,109.0,4.0,53700.0
+C51009,Douala,Salaried everyday,24.0,45.0,2428500.0
+C51010,Yaounde,Remittance receivers,10.0,16.0,3441900.0
+C51011,Yaounde,Salaried everyday,13.0,53.0,2678700.0
+C51012,Douala,Active traders,1.0,137.0,20934100.0
+C51013,Douala,Dormant / at risk,183.0,0.0,0.0
+C51014,Yaounde,Active traders,8.0,132.0,20465600.0
+C51015,Douala,Active traders,3.0,130.0,18123600.0
+C51016,Yaounde,Business & SME,2.0,196.0,149504600.0
+C51017,Bafoussam,Salaried everyday,10.0,55.0,3194100.0
+C51018,Bamenda,Business & SME,3.0,200.0,160209200.0
+C51019,Yaounde,Dormant / at risk,182.0,8.0,216300.0
+C51020,Yaounde,Active traders,9.0,143.0,21981900.0
+C51021,Yaounde,Dormant / at risk,272.0,2.0,48300.0
+C51022,Douala,Salaried everyday,2.0,53.0,3151900.0
+C51023,Kribi,Active traders,2.0,125.0,17258600.0
+C51024,Douala,Salaried everyday,7.0,44.0,2294500.0
+C51025,Garoua,Salaried everyday,12.0,54.0,3102300.0
+C51026,Douala,Business & SME,24.0,186.0,142540600.0
+C51027,Buea,Salaried everyday,11.0,47.0,2041000.0
+C51028,Limbe,Dormant / at risk,29.0,5.0,149000.0
+C51029,Yaounde,Remittance receivers,32.0,15.0,3134400.0
+C51030,Garoua,Salaried everyday,9.0,48.0,2802700.0
+C51031,Buea,Business & SME,3.0,174.0,130642900.0
+C51032,Douala,Salaried everyday,6.0,50.0,2733200.0
+C51033,Douala,Business & SME,2.0,166.0,130705800.0
+C51034,Kribi,Dormant / at risk,275.0,7.0,256800.0
+C51035,Bamenda,Dormant / at risk,33.0,4.0,90600.0
+C51036,Buea,Salaried everyday,8.0,56.0,3080600.0
+C51037,Douala,Salaried everyday,1.0,49.0,2523600.0
+C51038,Bamenda,Business & SME,6.0,169.0,132077500.0
+C51039,Bamenda,Salaried everyday,16.0,46.0,2704400.0
+C51040,Bamenda,Dormant / at risk,74.0,3.0,80000.0
+C51041,Kribi,Active traders,4.0,136.0,19195400.0
+C51042,Limbe,Active traders,8.0,127.0,19238400.0
+C51043,Buea,Remittance receivers,31.0,22.0,5808000.0
+C51044,Yaounde,Dormant / at risk,76.0,3.0,86100.0
+C51045,Douala,Active traders,6.0,119.0,17584200.0
+C51046,Yaounde,Active traders,2.0,126.0,18388000.0
+C51047,Douala,Salaried everyday,1.0,48.0,2834100.0
+C51048,Yaounde,Dormant / at risk,149.0,4.0,152400.0
+C51049,Douala,Dormant / at risk,316.0,3.0,85500.0
+C51050,Douala,Salaried everyday,3.0,58.0,3002900.0
+C51051,Limbe,Active traders,3.0,122.0,19269500.0
+C51052,Yaounde,Dormant / at risk,178.0,2.0,24000.0
+C51053,Buea,Active traders,4.0,135.0,19747400.0
+C51054,Yaounde,Salaried everyday,6.0,59.0,3321900.0
+C51055,Yaounde,Active traders,2.0,120.0,17511500.0
+C51056,Douala,Business & SME,8.0,167.0,116144300.0
+C51057,Bamenda,Business & SME,2.0,171.0,131914300.0
+C51058,Douala,Salaried everyday,4.0,57.0,3183200.0
+C51059,Limbe,Active traders,3.0,122.0,18384100.0
+C51060,Garoua,Salaried everyday,4.0,5.0,188500.0
+C51061,Yaounde,Dormant / at risk,418.0,2.0,51300.0
+C51062,Bamenda,Business & SME,4.0,187.0,138871200.0
+C51063,Douala,Dormant / at risk,169.0,4.0,167100.0
+C51064,Yaounde,Business & SME,2.0,168.0,133994700.0
+C51065,Bamenda,Dormant / at risk,49.0,3.0,85600.0
+C51066,Douala,Active traders,2.0,143.0,19911300.0
+C51067,Yaounde,Salaried everyday,12.0,63.0,3154400.0
+C51068,Limbe,Salaried everyday,3.0,48.0,2591100.0
+C51069,Yaounde,Active traders,8.0,121.0,19155900.0
+C51070,Douala,Salaried everyday,8.0,50.0,2751900.0
+C51071,Yaounde,Dormant / at risk,176.0,2.0,136000.0
+C51072,Douala,Salaried everyday,10.0,55.0,2924000.0
+C51073,Douala,Dormant / at risk,87.0,3.0,76600.0
+C51074,Kribi,Active traders,2.0,135.0,18865700.0
+C51075,Yaounde,Salaried everyday,7.0,62.0,3318600.0
+C51076,Yaounde,Active traders,2.0,139.0,19554000.0
+C51077,Douala,Salaried everyday,10.0,52.0,2363200.0
+C51078,Yaounde,Salaried everyday,1.0,54.0,3052400.0
+C51079,Douala,Salaried everyday,6.0,56.0,2764000.0
+C51080,Douala,Dormant / at risk,226.0,2.0,34800.0
+C51081,Yaounde,Active traders,5.0,141.0,22345100.0
+C51082,Buea,Active traders,3.0,127.0,17120400.0
+C51083,Douala,Salaried everyday,8.0,56.0,3427500.0
+C51084,Yaounde,Salaried everyday,5.0,35.0,1936300.0
+C51085,Yaounde,Business & SME,2.0,175.0,142210600.0
+C51086,Bafoussam,Salaried everyday,5.0,42.0,2169200.0
+C51087,Limbe,Salaried everyday,4.0,48.0,2496700.0
+C51088,Douala,Salaried everyday,10.0,53.0,3034500.0
+C51089,Yaounde,Remittance receivers,36.0,20.0,4755700.0
+C51090,Buea,Dormant / at risk,69.0,2.0,26800.0
+C51091,Yaounde,Active traders,4.0,144.0,18815700.0
+C51092,Douala,Active traders,1.0,137.0,18908700.0
+C51093,Douala,Salaried everyday,8.0,67.0,3463700.0
+C51094,Yaounde,Salaried everyday,4.0,52.0,2401000.0
+C51095,Yaounde,Salaried everyday,7.0,44.0,2357200.0
+C51096,Yaounde,Dormant / at risk,237.0,4.0,169900.0
+C51097,Yaounde,Salaried everyday,1.0,60.0,3768500.0
+C51098,Douala,Dormant / at risk,103.0,4.0,87800.0
+C51099,Yaounde,Salaried everyday,2.0,58.0,3019900.0
+C51100,Yaounde,Active traders,5.0,134.0,18549900.0
+C51101,Limbe,Remittance receivers,19.0,15.0,2876600.0
+C51102,Garoua,Salaried everyday,8.0,44.0,2396800.0
+C51103,Yaounde,Dormant / at risk,65.0,2.0,38000.0
+C51104,Buea,Remittance receivers,31.0,22.0,3959300.0
+C51105,Yaounde,Business & SME,3.0,167.0,122390600.0
+C51106,Douala,Active traders,7.0,128.0,19908900.0
+C51107,Yaounde,Salaried everyday,14.0,58.0,3203800.0
+C51108,Yaounde,Active traders,5.0,132.0,18938900.0
+C51109,Douala,Salaried everyday,5.0,57.0,2632300.0
+C51110,Garoua,Dormant / at risk,193.0,3.0,86100.0
+C51111,Yaounde,Dormant / at risk,25.0,6.0,226100.0
+C51112,Kribi,Active traders,2.0,145.0,18379000.0
+C51113,Bafoussam,Business & SME,3.0,178.0,135350800.0
+C51114,Kribi,Remittance receivers,14.0,11.0,2194000.0
+C51115,Yaounde,Salaried everyday,10.0,68.0,3974800.0
+C51116,Yaounde,Salaried everyday,6.0,56.0,2914900.0
+C51117,Kribi,Active traders,4.0,125.0,18942500.0
+C51118,Buea,Active traders,3.0,142.0,20315400.0
+C51119,Douala,Business & SME,4.0,187.0,147151300.0
+C51120,Yaounde,Business & SME,7.0,169.0,127668000.0
+C51121,Bamenda,Salaried everyday,7.0,61.0,3153900.0
+C51122,Yaounde,Dormant / at risk,65.0,3.0,106000.0
+C51123,Douala,Salaried everyday,17.0,54.0,3231800.0
+C51124,Kribi,Salaried everyday,15.0,45.0,2584800.0
+C51125,Yaounde,Salaried everyday,1.0,52.0,2366600.0
+C51126,Douala,Active traders,4.0,101.0,14637600.0
+C51127,Bafoussam,Dormant / at risk,183.0,0.0,0.0
+C51128,Garoua,Business & SME,2.0,177.0,137290800.0
+C51129,Yaounde,Active traders,2.0,119.0,17392800.0
+C51130,Bamenda,Dormant / at risk,144.0,6.0,161600.0
+C51131,Douala,Dormant / at risk,327.0,2.0,91000.0
+C51132,Garoua,Active traders,5.0,138.0,20111200.0
+C51133,Yaounde,Remittance receivers,12.0,12.0,2585500.0
+C51134,Douala,Dormant / at risk,52.0,1.0,19000.0
+C51135,Douala,Salaried everyday,16.0,50.0,2750200.0
+C51136,Yaounde,Active traders,2.0,143.0,22495600.0
+C51137,Douala,Business & SME,9.0,171.0,128157600.0
+C51138,Yaounde,Active traders,4.0,124.0,18257000.0
+C51139,Yaounde,Salaried everyday,2.0,48.0,2683000.0
+C51140,Bafoussam,Salaried everyday,4.0,62.0,3820300.0
+C51141,Yaounde,Dormant / at risk,183.0,0.0,0.0
+C51142,Yaounde,Dormant / at risk,163.0,3.0,69500.0
+C51143,Yaounde,Salaried everyday,2.0,53.0,2985000.0
+C51144,Bamenda,Remittance receivers,20.0,21.0,5513200.0
+C51145,Yaounde,Business & SME,4.0,198.0,142275700.0
+C51146,Yaounde,Active traders,5.0,127.0,18374400.0
+C51147,Bafoussam,Active traders,6.0,131.0,19486200.0
+C51148,Douala,Salaried everyday,12.0,48.0,2433000.0
+C51149,Buea,Remittance receivers,28.0,18.0,3674900.0
+C51150,Buea,Active traders,14.0,147.0,22255900.0
+C51151,Douala,Business & SME,3.0,210.0,157042300.0
+C51152,Bafoussam,Business & SME,1.0,189.0,142374600.0
+C51153,Douala,Dormant / at risk,225.0,5.0,93800.0
+C51154,Bafoussam,Business & SME,2.0,196.0,149894000.0
+C51155,Kribi,Salaried everyday,8.0,54.0,3111400.0
+C51156,Bafoussam,Salaried everyday,11.0,40.0,2046200.0
+C51157,Yaounde,Active traders,6.0,143.0,21567400.0
+C51158,Yaounde,Salaried everyday,9.0,50.0,2373400.0
+C51159,Kribi,Active traders,3.0,130.0,18641800.0
+C51160,Yaounde,Salaried everyday,5.0,52.0,2612800.0
+C51161,Yaounde,Salaried everyday,8.0,57.0,3184700.0
+C51162,Yaounde,Salaried everyday,12.0,52.0,2607100.0
+C51163,Bamenda,Salaried everyday,25.0,46.0,2811400.0
+C51164,Douala,Salaried everyday,1.0,46.0,2370200.0
+C51165,Douala,Dormant / at risk,278.0,3.0,159500.0
+C51166,Yaounde,Salaried everyday,6.0,53.0,2782700.0
+C51167,Douala,Dormant / at risk,52.0,5.0,108100.0
+C51168,Yaounde,Salaried everyday,11.0,63.0,3820700.0
+C51169,Bafoussam,Business & SME,4.0,190.0,137420600.0
+C51170,Douala,Active traders,6.0,120.0,17537000.0
+C51171,Douala,Business & SME,2.0,180.0,141496000.0
+C51172,Bafoussam,Dormant / at risk,337.0,1.0,16900.0
+C51173,Yaounde,Active traders,3.0,135.0,19275000.0
+C51174,Yaounde,Business & SME,2.0,171.0,123285800.0
+C51175,Limbe,Salaried everyday,10.0,61.0,3602500.0
+C51176,Yaounde,Remittance receivers,22.0,17.0,3888700.0
+C51177,Douala,Active traders,2.0,138.0,20670800.0
+C51178,Douala,Salaried everyday,10.0,48.0,2588100.0
+C51179,Yaounde,Salaried everyday,4.0,45.0,2696700.0
+C51180,Yaounde,Salaried everyday,21.0,42.0,2934400.0
+C51181,Douala,Remittance receivers,12.0,19.0,3935500.0
+C51182,Douala,Active traders,1.0,130.0,17063100.0
+C51183,Douala,Active traders,5.0,137.0,19968200.0
+C51184,Buea,Business & SME,2.0,176.0,131532900.0
+C51185,Garoua,Active traders,3.0,121.0,17513100.0
+C51186,Buea,Dormant / at risk,35.0,3.0,113400.0
+C51187,Bafoussam,Remittance receivers,32.0,18.0,2913300.0
+C51188,Garoua,Business & SME,1.0,189.0,157581400.0
+C51189,Kribi,Salaried everyday,21.0,44.0,2404800.0
+C51190,Garoua,Active traders,8.0,135.0,20635200.0
+C51191,Douala,Active traders,4.0,113.0,15912200.0
+C51192,Douala,Remittance receivers,18.0,16.0,3554800.0
+C51193,Garoua,Salaried everyday,25.0,39.0,2225200.0
+C51194,Limbe,Salaried everyday,29.0,55.0,2680200.0
+C51195,Douala,Remittance receivers,18.0,19.0,4249900.0
+C51196,Bafoussam,Active traders,7.0,141.0,20563100.0
+C51197,Douala,Salaried everyday,6.0,58.0,3284700.0
+C51198,Bafoussam,Salaried everyday,14.0,64.0,3144600.0
+C51199,Douala,Salaried everyday,5.0,54.0,2817400.0
+C51200,Douala,Active traders,2.0,135.0,19215500.0
+C51201,Garoua,Active traders,7.0,135.0,20401500.0
+C51202,Yaounde,Dormant / at risk,254.0,3.0,38600.0
+C51203,Bamenda,Business & SME,2.0,144.0,114683600.0
+C51204,Yaounde,Salaried everyday,9.0,53.0,2759800.0
+C51205,Buea,Business & SME,4.0,200.0,147399300.0
+C51206,Douala,Salaried everyday,11.0,52.0,2782000.0
+C51207,Douala,Remittance receivers,19.0,15.0,3962300.0
+C51208,Douala,Salaried everyday,17.0,45.0,2458200.0
+C51209,Douala,Business & SME,1.0,157.0,124624400.0
+C51210,Bafoussam,Dormant / at risk,139.0,5.0,124100.0
+C51211,Kribi,Dormant / at risk,139.0,5.0,108700.0
+C51212,Yaounde,Active traders,5.0,146.0,22479500.0
+C51213,Douala,Salaried everyday,6.0,51.0,2997700.0
+C51214,Douala,Salaried everyday,8.0,50.0,2815700.0
+C51215,Garoua,Salaried everyday,11.0,48.0,2456000.0
+C51216,Douala,Salaried everyday,8.0,65.0,3338200.0
+C51217,Bafoussam,Salaried everyday,2.0,51.0,2924100.0
+C51218,Douala,Dormant / at risk,120.0,4.0,106700.0
+C51219,Bamenda,Salaried everyday,6.0,56.0,3281300.0
+C51220,Yaounde,Salaried everyday,7.0,56.0,2843100.0
+C51221,Yaounde,Dormant / at risk,259.0,5.0,139800.0
+C51222,Douala,Remittance receivers,31.0,15.0,3418900.0
+C51223,Yaounde,Salaried everyday,13.0,43.0,1800800.0
+C51224,Bafoussam,Active traders,3.0,153.0,23897000.0
+C51225,Douala,Active traders,9.0,146.0,20533100.0
+C51226,Douala,Remittance receivers,36.0,20.0,4050200.0
+C51227,Bamenda,Salaried everyday,7.0,61.0,3293600.0
+C51228,Douala,Remittance receivers,15.0,20.0,4128900.0
+C51229,Bamenda,Salaried everyday,8.0,55.0,3068500.0
+C51230,Yaounde,Active traders,6.0,123.0,17812300.0
+C51231,Bafoussam,Dormant / at risk,89.0,3.0,134800.0
+C51232,Limbe,Salaried everyday,15.0,65.0,3851200.0
+C51233,Douala,Remittance receivers,11.0,25.0,4613600.0
+C51234,Limbe,Active traders,2.0,130.0,17685200.0
+C51235,Buea,Salaried everyday,6.0,62.0,3139400.0
+C51236,Yaounde,Active traders,5.0,144.0,20762800.0
+C51237,Douala,Salaried everyday,7.0,49.0,2833800.0
+C51238,Garoua,Active traders,1.0,131.0,18586400.0
+C51239,Yaounde,Active traders,2.0,134.0,18240100.0
+C51240,Douala,Remittance receivers,9.0,22.0,4184800.0
+C51241,Douala,Dormant / at risk,264.0,4.0,180900.0
+C51242,Yaounde,Dormant / at risk,22.0,4.0,112800.0
+C51243,Douala,Active traders,6.0,143.0,21083700.0
+C51244,Yaounde,Dormant / at risk,91.0,1.0,13500.0
+C51245,Douala,Dormant / at risk,142.0,1.0,20000.0
+C51246,Bafoussam,Active traders,1.0,152.0,21044400.0
+C51247,Yaounde,Salaried everyday,12.0,58.0,3783200.0
+C51248,Douala,Active traders,2.0,137.0,21163900.0
+C51249,Yaounde,Remittance receivers,110.0,16.0,2940500.0
+C51250,Douala,Active traders,2.0,129.0,18724200.0
+C51251,Douala,Salaried everyday,12.0,55.0,3434200.0
+C51252,Yaounde,Dormant / at risk,135.0,2.0,89100.0
+C51253,Douala,Business & SME,2.0,182.0,144398200.0
+C51254,Yaounde,Salaried everyday,12.0,56.0,3190800.0
+C51255,Yaounde,Dormant / at risk,162.0,4.0,126800.0
+C51256,Yaounde,Active traders,11.0,143.0,19414900.0
+C51257,Yaounde,Active traders,1.0,147.0,22131400.0
+C51258,Garoua,Active traders,3.0,147.0,20794500.0
+C51259,Kribi,Active traders,2.0,136.0,20432400.0
+C51260,Douala,Dormant / at risk,183.0,0.0,0.0
+C51261,Yaounde,Business & SME,1.0,184.0,131530500.0
+C51262,Douala,Salaried everyday,18.0,58.0,2634200.0
+C51263,Yaounde,Active traders,6.0,139.0,20844600.0
+C51264,Yaounde,Salaried everyday,15.0,58.0,3088900.0
+C51265,Douala,Active traders,4.0,125.0,16989400.0
+C51266,Limbe,Dormant / at risk,316.0,8.0,259500.0
+C51267,Yaounde,Active traders,8.0,132.0,18668200.0
+C51268,Yaounde,Dormant / at risk,230.0,7.0,284300.0
+C51269,Bamenda,Salaried everyday,19.0,53.0,2840400.0
+C51270,Yaounde,Business & SME,2.0,193.0,151870900.0
+C51271,Buea,Salaried everyday,7.0,37.0,1908000.0
+C51272,Douala,Salaried everyday,12.0,55.0,3021800.0
+C51273,Douala,Active traders,10.0,138.0,19747500.0
+C51274,Douala,Dormant / at risk,100.0,5.0,133300.0
+C51275,Yaounde,Remittance receivers,48.0,20.0,4562200.0
+C51276,Yaounde,Salaried everyday,3.0,63.0,3117300.0
+C51277,Douala,Salaried everyday,13.0,49.0,2707100.0
+C51278,Douala,Salaried everyday,3.0,66.0,3453800.0
+C51279,Yaounde,Business & SME,6.0,174.0,133955200.0
+C51280,Buea,Dormant / at risk,167.0,2.0,46100.0
+C51281,Douala,Business & SME,2.0,200.0,160540000.0
+C51282,Yaounde,Remittance receivers,40.0,18.0,3405000.0
+C51283,Garoua,Active traders,3.0,120.0,17367700.0
+C51284,Garoua,Remittance receivers,76.0,17.0,2742600.0
+C51285,Yaounde,Active traders,2.0,128.0,16572000.0
+C51286,Bamenda,Remittance receivers,87.0,14.0,2759000.0
+C51287,Yaounde,Salaried everyday,3.0,55.0,2736400.0
+C51288,Bamenda,Remittance receivers,22.0,14.0,4078600.0
+C51289,Douala,Salaried everyday,14.0,61.0,3903500.0
+C51290,Douala,Salaried everyday,3.0,54.0,2886000.0
+C51291,Yaounde,Salaried everyday,13.0,41.0,1757100.0
+C51292,Garoua,Active traders,6.0,137.0,20554100.0
+C51293,Buea,Salaried everyday,5.0,47.0,2455600.0
+C51294,Yaounde,Business & SME,1.0,179.0,137439400.0
+C51295,Yaounde,Business & SME,1.0,163.0,131881300.0
+C51296,Kribi,Salaried everyday,7.0,62.0,3508500.0
+C51297,Buea,Remittance receivers,31.0,19.0,4237300.0
+C51298,Yaounde,Business & SME,6.0,182.0,133642500.0
+C51299,Douala,Dormant / at risk,456.0,4.0,55200.0
+C51300,Douala,Dormant / at risk,135.0,3.0,67700.0
+C51301,Yaounde,Dormant / at risk,247.0,2.0,105400.0
+C51302,Douala,Dormant / at risk,165.0,4.0,116500.0
+C51303,Douala,Dormant / at risk,36.0,2.0,55200.0
+C51304,Yaounde,Dormant / at risk,129.0,3.0,46500.0
+C51305,Yaounde,Dormant / at risk,58.0,5.0,133300.0
+C51306,Douala,Active traders,6.0,144.0,19415200.0
+C51307,Yaounde,Salaried everyday,9.0,53.0,2926700.0
+C51308,Douala,Dormant / at risk,463.0,1.0,50900.0
+C51309,Kribi,Salaried everyday,5.0,51.0,2822000.0
+C51310,Douala,Dormant / at risk,99.0,2.0,60500.0
+C51311,Douala,Dormant / at risk,101.0,6.0,114900.0
+C51312,Garoua,Business & SME,3.0,199.0,162726300.0
+C51313,Yaounde,Salaried everyday,3.0,65.0,3473100.0
+C51314,Douala,Business & SME,2.0,201.0,175897400.0
+C51315,Garoua,Dormant / at risk,233.0,4.0,145200.0
+C51316,Buea,Salaried everyday,16.0,43.0,2443500.0
+C51317,Douala,Dormant / at risk,138.0,5.0,121800.0
+C51318,Limbe,Remittance receivers,66.0,20.0,4578000.0
+C51319,Yaounde,Dormant / at risk,202.0,6.0,104300.0
+C51320,Garoua,Salaried everyday,19.0,38.0,1899500.0
+C51321,Garoua,Dormant / at risk,187.0,5.0,172800.0
+C51322,Douala,Salaried everyday,9.0,56.0,2855500.0
+C51323,Yaounde,Remittance receivers,13.0,27.0,5928900.0
+C51324,Yaounde,Dormant / at risk,110.0,3.0,91800.0
+C51325,Yaounde,Active traders,2.0,118.0,17972600.0
+C51326,Douala,Salaried everyday,7.0,69.0,3633900.0
+C51327,Douala,Dormant / at risk,243.0,4.0,170700.0
+C51328,Douala,Active traders,1.0,149.0,21896500.0
+C51329,Douala,Salaried everyday,5.0,58.0,3098900.0
+C51330,Garoua,Dormant / at risk,46.0,6.0,156900.0
+C51331,Yaounde,Dormant / at risk,67.0,6.0,166600.0
+C51332,Douala,Dormant / at risk,23.0,2.0,53300.0
+C51333,Douala,Business & SME,2.0,183.0,134365700.0
+C51334,Yaounde,Salaried everyday,2.0,49.0,2634100.0
+C51335,Bafoussam,Active traders,1.0,135.0,19238200.0
+C51336,Douala,Active traders,1.0,142.0,21161800.0
+C51337,Yaounde,Active traders,2.0,121.0,17964700.0
+C51338,Yaounde,Salaried everyday,8.0,48.0,2605400.0
+C51339,Bafoussam,Salaried everyday,8.0,53.0,2962900.0
+C51340,Douala,Salaried everyday,1.0,38.0,2085300.0
+C51341,Yaounde,Salaried everyday,8.0,49.0,2546500.0
+C51342,Yaounde,Active traders,9.0,120.0,16771800.0
+C51343,Yaounde,Active traders,10.0,132.0,20279800.0
+C51344,Bamenda,Business & SME,13.0,190.0,144302800.0
+C51345,Yaounde,Active traders,2.0,139.0,19442600.0
+C51346,Yaounde,Active traders,2.0,136.0,19032700.0
+C51347,Yaounde,Salaried everyday,9.0,62.0,3612700.0
+C51348,Buea,Salaried everyday,7.0,53.0,2496800.0
+C51349,Douala,Salaried everyday,11.0,42.0,2019100.0
+C51350,Garoua,Salaried everyday,11.0,60.0,3177300.0
+C51351,Yaounde,Salaried everyday,1.0,58.0,3177100.0
+C51352,Yaounde,Active traders,1.0,129.0,18637300.0
+C51353,Bamenda,Salaried everyday,8.0,45.0,2508800.0
+C51354,Buea,Salaried everyday,3.0,57.0,2520700.0
+C51355,Yaounde,Remittance receivers,26.0,17.0,4231500.0
+C51356,Limbe,Active traders,5.0,113.0,14569400.0
+C51357,Douala,Active traders,5.0,133.0,19394600.0
+C51358,Douala,Remittance receivers,49.0,12.0,2756100.0
+C51359,Yaounde,Remittance receivers,32.0,16.0,4408100.0
+C51360,Yaounde,Remittance receivers,8.0,18.0,3989300.0
+C51361,Douala,Active traders,3.0,126.0,18765300.0
+C51362,Garoua,Salaried everyday,5.0,55.0,2823000.0
+C51363,Buea,Dormant / at risk,70.0,3.0,112600.0
+C51364,Yaounde,Business & SME,4.0,169.0,138615200.0
+C51365,Douala,Dormant / at risk,177.0,4.0,93400.0
+C51366,Douala,Salaried everyday,19.0,50.0,2542700.0
+C51367,Buea,Salaried everyday,8.0,49.0,2609200.0
+C51368,Limbe,Dormant / at risk,335.0,6.0,213500.0
+C51369,Bafoussam,Salaried everyday,7.0,55.0,2913300.0
+C51370,Yaounde,Dormant / at risk,242.0,2.0,56900.0
+C51371,Douala,Remittance receivers,40.0,9.0,2129100.0
+C51372,Yaounde,Salaried everyday,5.0,58.0,3061500.0
+C51373,Douala,Business & SME,1.0,165.0,140835500.0
+C51374,Limbe,Salaried everyday,10.0,54.0,3383000.0
+C51375,Douala,Dormant / at risk,89.0,6.0,269600.0
+C51376,Douala,Business & SME,1.0,174.0,138911300.0
+C51377,Douala,Remittance receivers,65.0,18.0,3782700.0
+C51378,Yaounde,Salaried everyday,6.0,51.0,2978500.0
+C51379,Yaounde,Salaried everyday,10.0,46.0,2272700.0
+C51380,Yaounde,Active traders,3.0,149.0,19561600.0
+C51381,Douala,Remittance receivers,27.0,15.0,3215200.0
+C51382,Douala,Dormant / at risk,296.0,3.0,53800.0
+C51383,Yaounde,Salaried everyday,9.0,49.0,2737800.0
+C51384,Douala,Active traders,2.0,147.0,19434600.0
+C51385,Limbe,Dormant / at risk,335.0,1.0,10900.0
+C51386,Buea,Salaried everyday,5.0,56.0,3177100.0
+C51387,Yaounde,Business & SME,5.0,179.0,140668200.0
+C51388,Bamenda,Dormant / at risk,184.0,2.0,136600.0
+C51389,Douala,Business & SME,6.0,203.0,163006900.0
+C51390,Douala,Salaried everyday,6.0,58.0,3198400.0
+C51391,Douala,Business & SME,6.0,192.0,149909400.0
+C51392,Yaounde,Salaried everyday,22.0,38.0,2113100.0
+C51393,Douala,Salaried everyday,11.0,54.0,3121100.0
+C51394,Garoua,Dormant / at risk,275.0,6.0,222100.0
+C51395,Garoua,Remittance receivers,37.0,14.0,3268900.0
+C51396,Limbe,Salaried everyday,11.0,59.0,2853800.0
+C51397,Limbe,Business & SME,4.0,172.0,141538800.0
+C51398,Yaounde,Active traders,1.0,132.0,19092700.0
+C51399,Garoua,Dormant / at risk,183.0,0.0,0.0
+C51400,Bafoussam,Business & SME,5.0,193.0,136928200.0
+C51401,Douala,Dormant / at risk,59.0,3.0,68700.0
+C51402,Yaounde,Remittance receivers,38.0,20.0,4078500.0
+C51403,Douala,Salaried everyday,5.0,65.0,2932300.0
+C51404,Douala,Active traders,1.0,112.0,15316000.0
+C51405,Bamenda,Salaried everyday,5.0,58.0,2928500.0
+C51406,Bafoussam,Salaried everyday,4.0,53.0,3026000.0
+C51407,Yaounde,Salaried everyday,6.0,60.0,3333000.0
+C51408,Yaounde,Active traders,2.0,129.0,18082200.0
+C51409,Douala,Salaried everyday,10.0,53.0,3109200.0
+C51410,Yaounde,Salaried everyday,2.0,68.0,3387200.0
+C51411,Yaounde,Dormant / at risk,142.0,5.0,222000.0
+C51412,Douala,Salaried everyday,14.0,52.0,2816300.0
+C51413,Garoua,Active traders,5.0,139.0,20790300.0
+C51414,Limbe,Business & SME,6.0,175.0,142040300.0
+C51415,Yaounde,Salaried everyday,7.0,47.0,2533500.0
+C51416,Douala,Active traders,3.0,139.0,20312100.0
+C51417,Douala,Salaried everyday,4.0,45.0,2466200.0
+C51418,Yaounde,Dormant / at risk,299.0,2.0,56300.0
+C51419,Bamenda,Salaried everyday,4.0,55.0,2886300.0
+C51420,Douala,Salaried everyday,5.0,64.0,3677600.0
+C51421,Kribi,Active traders,3.0,149.0,20831000.0
+C51422,Yaounde,Remittance receivers,9.0,23.0,5150300.0
+C51423,Limbe,Dormant / at risk,201.0,4.0,144300.0
+C51424,Limbe,Active traders,11.0,143.0,20804500.0
+C51425,Bafoussam,Dormant / at risk,195.0,3.0,72600.0
+C51426,Douala,Business & SME,4.0,174.0,132584600.0
+C51427,Bafoussam,Dormant / at risk,287.0,1.0,42200.0
+C51428,Yaounde,Dormant / at risk,108.0,2.0,97600.0
+C51429,Yaounde,Dormant / at risk,198.0,1.0,8400.0
+C51430,Yaounde,Salaried everyday,10.0,69.0,3329000.0
+C51431,Douala,Dormant / at risk,244.0,5.0,143300.0
+C51432,Yaounde,Business & SME,1.0,169.0,130526300.0
+C51433,Douala,Salaried everyday,4.0,43.0,2073500.0
+C51434,Limbe,Salaried everyday,6.0,60.0,4058300.0
+C51435,Douala,Salaried everyday,6.0,53.0,2602900.0
+C51436,Douala,Active traders,1.0,125.0,17730400.0
+C51437,Yaounde,Salaried everyday,14.0,50.0,2407700.0
+C51438,Bamenda,Active traders,3.0,136.0,18425200.0
+C51439,Limbe,Salaried everyday,5.0,57.0,2727700.0
+C51440,Yaounde,Salaried everyday,1.0,60.0,2693000.0
+C51441,Yaounde,Salaried everyday,6.0,58.0,2539400.0
+C51442,Douala,Salaried everyday,13.0,66.0,3603500.0
+C51443,Kribi,Dormant / at risk,49.0,4.0,131300.0
+C51444,Douala,Business & SME,2.0,177.0,128464500.0
+C51445,Douala,Business & SME,1.0,173.0,151386300.0
+C51446,Douala,Dormant / at risk,52.0,4.0,80200.0
+C51447,Bafoussam,Active traders,3.0,145.0,21497200.0
+C51448,Douala,Dormant / at risk,268.0,2.0,69900.0
+C51449,Garoua,Business & SME,7.0,170.0,136701600.0
+C51450,Bamenda,Active traders,2.0,151.0,22030200.0
+C51451,Garoua,Business & SME,3.0,167.0,126513200.0
+C51452,Douala,Active traders,1.0,133.0,19264300.0
+C51453,Bafoussam,Salaried everyday,4.0,65.0,3366200.0
+C51454,Kribi,Salaried everyday,20.0,49.0,2766700.0
+C51455,Garoua,Dormant / at risk,36.0,5.0,179100.0
+C51456,Douala,Active traders,1.0,124.0,18349300.0
+C51457,Douala,Dormant / at risk,54.0,1.0,13300.0
+C51458,Yaounde,Active traders,4.0,131.0,19589000.0
+C51459,Douala,Salaried everyday,12.0,47.0,2963100.0
+C51460,Douala,Active traders,2.0,127.0,16714400.0
+C51461,Douala,Salaried everyday,9.0,43.0,2778200.0
+C51462,Yaounde,Remittance receivers,9.0,19.0,3369700.0
+C51463,Bafoussam,Active traders,3.0,139.0,20850400.0
+C51464,Douala,Remittance receivers,1.0,21.0,5691100.0
+C51465,Douala,Salaried everyday,13.0,57.0,3256200.0
+C51466,Douala,Salaried everyday,13.0,59.0,2770400.0
+C51467,Garoua,Salaried everyday,5.0,64.0,3363900.0
+C51468,Douala,Dormant / at risk,184.0,5.0,92900.0
+C51469,Douala,Salaried everyday,7.0,50.0,2739900.0
+C51470,Garoua,Active traders,2.0,128.0,17144400.0
+C51471,Bafoussam,Active traders,6.0,103.0,16273900.0
+C51472,Douala,Salaried everyday,2.0,55.0,2620300.0
+C51473,Douala,Salaried everyday,5.0,66.0,4012700.0
+C51474,Limbe,Active traders,5.0,127.0,15611600.0
+C51475,Douala,Active traders,6.0,129.0,17256600.0
+C51476,Garoua,Dormant / at risk,12.0,3.0,115000.0
+C51477,Yaounde,Dormant / at risk,346.0,5.0,106400.0
+C51478,Bamenda,Dormant / at risk,106.0,1.0,18500.0
+C51479,Douala,Salaried everyday,2.0,60.0,3204000.0
+C51480,Yaounde,Active traders,3.0,143.0,19993500.0
+C51481,Douala,Salaried everyday,10.0,49.0,2604700.0
+C51482,Bafoussam,Dormant / at risk,161.0,4.0,111800.0
+C51483,Kribi,Salaried everyday,3.0,64.0,3344300.0
+C51484,Yaounde,Active traders,10.0,104.0,15538600.0
+C51485,Yaounde,Salaried everyday,5.0,56.0,2881100.0
+C51486,Bamenda,Salaried everyday,8.0,58.0,3220600.0
+C51487,Bafoussam,Dormant / at risk,187.0,1.0,24000.0
+C51488,Bamenda,Active traders,3.0,149.0,21398900.0
+C51489,Douala,Active traders,4.0,131.0,18349800.0
+C51490,Garoua,Remittance receivers,21.0,27.0,7311300.0
+C51491,Limbe,Active traders,6.0,128.0,17726800.0
+C51492,Bafoussam,Dormant / at risk,21.0,3.0,92800.0
+C51493,Douala,Dormant / at risk,125.0,3.0,114000.0
+C51494,Yaounde,Salaried everyday,2.0,58.0,3667100.0
+C51495,Yaounde,Active traders,4.0,130.0,19556400.0
+C51496,Limbe,Salaried everyday,8.0,55.0,3029300.0
+C51497,Yaounde,Active traders,4.0,130.0,18205000.0
+C51498,Yaounde,Active traders,1.0,112.0,15325600.0
+C51499,Yaounde,Remittance receivers,22.0,18.0,4480800.0
+C51500,Douala,Salaried everyday,7.0,53.0,2497100.0
+C51501,Kribi,Active traders,4.0,116.0,15079000.0
+C51502,Bafoussam,Active traders,6.0,144.0,20563500.0
+C51503,Bafoussam,Dormant / at risk,150.0,5.0,193100.0
+C51504,Yaounde,Dormant / at risk,310.0,7.0,281400.0
+C51505,Douala,Salaried everyday,4.0,45.0,2804500.0
+C51506,Bafoussam,Remittance receivers,36.0,19.0,6452200.0
+C51507,Douala,Salaried everyday,5.0,44.0,2218200.0
+C51508,Douala,Business & SME,1.0,153.0,118691300.0
+C51509,Yaounde,Salaried everyday,5.0,53.0,3033000.0
+C51510,Yaounde,Salaried everyday,8.0,64.0,3047600.0
+C51511,Yaounde,Dormant / at risk,192.0,4.0,139100.0
+C51512,Limbe,Dormant / at risk,220.0,1.0,74400.0
+C51513,Yaounde,Active traders,7.0,136.0,19530300.0
+C51514,Bamenda,Salaried everyday,7.0,53.0,3462600.0
+C51515,Douala,Salaried everyday,12.0,53.0,3131800.0
+C51516,Garoua,Salaried everyday,11.0,58.0,3052900.0
+C51517,Bafoussam,Active traders,5.0,138.0,18685700.0
+C51518,Yaounde,Salaried everyday,10.0,55.0,2787700.0
+C51519,Yaounde,Salaried everyday,10.0,60.0,3392200.0
+C51520,Yaounde,Salaried everyday,21.0,60.0,3349800.0
+C51521,Yaounde,Salaried everyday,12.0,53.0,2416200.0
+C51522,Garoua,Dormant / at risk,246.0,4.0,126700.0
+C51523,Douala,Business & SME,10.0,175.0,127816800.0
+C51524,Douala,Remittance receivers,10.0,20.0,4136500.0
+C51525,Bamenda,Business & SME,3.0,185.0,138336700.0
+C51526,Yaounde,Salaried everyday,6.0,52.0,2627000.0
+C51527,Bafoussam,Business & SME,3.0,195.0,157763400.0
+C51528,Kribi,Dormant / at risk,91.0,1.0,33100.0
+C51529,Yaounde,Dormant / at risk,399.0,3.0,49700.0
+C51530,Buea,Active traders,1.0,127.0,16681500.0
+C51531,Douala,Dormant / at risk,61.0,4.0,62300.0
+C51532,Bafoussam,Remittance receivers,11.0,16.0,3625600.0
+C51533,Bafoussam,Salaried everyday,9.0,48.0,2513800.0
+C51534,Yaounde,Active traders,3.0,124.0,17522900.0
+C51535,Douala,Salaried everyday,35.0,53.0,2853200.0
+C51536,Douala,Salaried everyday,11.0,55.0,3158900.0
+C51537,Yaounde,Active traders,7.0,139.0,19242900.0
+C51538,Douala,Business & SME,2.0,174.0,136967300.0
+C51539,Yaounde,Salaried everyday,2.0,59.0,2901500.0
+C51540,Yaounde,Salaried everyday,8.0,54.0,2975200.0
+C51541,Kribi,Active traders,11.0,149.0,19841600.0
+C51542,Kribi,Salaried everyday,3.0,59.0,3186000.0
+C51543,Yaounde,Remittance receivers,21.0,16.0,4937100.0
+C51544,Buea,Salaried everyday,7.0,57.0,3091400.0
+C51545,Yaounde,Active traders,1.0,125.0,17937200.0
+C51546,Yaounde,Dormant / at risk,130.0,1.0,8500.0
+C51547,Yaounde,Dormant / at risk,72.0,4.0,89700.0
+C51548,Bamenda,Salaried everyday,5.0,58.0,3421200.0
+C51549,Douala,Salaried everyday,5.0,61.0,3230200.0
+C51550,Douala,Salaried everyday,10.0,46.0,3060900.0
+C51551,Bafoussam,Salaried everyday,14.0,42.0,1921200.0
+C51552,Bamenda,Salaried everyday,7.0,55.0,3052200.0
+C51553,Douala,Remittance receivers,23.0,28.0,6681400.0
+C51554,Kribi,Active traders,4.0,148.0,20790300.0
+C51555,Garoua,Salaried everyday,7.0,58.0,2800200.0
+C51556,Douala,Salaried everyday,1.0,78.0,4515300.0
+C51557,Bamenda,Salaried everyday,3.0,54.0,2918700.0
+C51558,Douala,Remittance receivers,11.0,15.0,2643200.0
+C51559,Garoua,Salaried everyday,14.0,65.0,3442100.0
+C51560,Douala,Salaried everyday,8.0,44.0,2866900.0
+C51561,Douala,Business & SME,2.0,176.0,144769200.0
+C51562,Yaounde,Salaried everyday,5.0,57.0,3001800.0
+C51563,Yaounde,Remittance receivers,41.0,20.0,4467900.0
+C51564,Yaounde,Salaried everyday,11.0,56.0,3304600.0
+C51565,Yaounde,Business & SME,3.0,170.0,130788300.0
+C51566,Bamenda,Salaried everyday,5.0,44.0,2046000.0
+C51567,Yaounde,Salaried everyday,23.0,56.0,3140300.0
+C51568,Yaounde,Business & SME,2.0,164.0,120410500.0
+C51569,Bafoussam,Salaried everyday,4.0,67.0,3542200.0
+C51570,Bamenda,Remittance receivers,17.0,23.0,5034700.0
+C51571,Kribi,Dormant / at risk,54.0,2.0,47300.0
+C51572,Douala,Salaried everyday,2.0,43.0,2476000.0
+C51573,Kribi,Active traders,1.0,119.0,16617500.0
+C51574,Douala,Remittance receivers,11.0,19.0,4009800.0
+C51575,Douala,Salaried everyday,6.0,48.0,2242800.0
+C51576,Bafoussam,Active traders,3.0,112.0,17216800.0
+C51577,Douala,Salaried everyday,13.0,46.0,2574900.0
+C51578,Bafoussam,Salaried everyday,15.0,50.0,2783800.0
+C51579,Yaounde,Salaried everyday,3.0,56.0,2903900.0
+C51580,Kribi,Business & SME,1.0,175.0,136660600.0
+C51581,Bamenda,Business & SME,4.0,157.0,128737100.0
+C51582,Yaounde,Business & SME,4.0,182.0,147985000.0
+C51583,Bafoussam,Dormant / at risk,87.0,4.0,228500.0
+C51584,Douala,Dormant / at risk,46.0,7.0,270100.0
+C51585,Yaounde,Salaried everyday,11.0,58.0,2881000.0
+C51586,Garoua,Business & SME,2.0,181.0,134491900.0
+C51587,Yaounde,Salaried everyday,7.0,66.0,3214800.0
+C51588,Yaounde,Salaried everyday,5.0,63.0,2958700.0
+C51589,Douala,Dormant / at risk,32.0,4.0,66400.0
+C51590,Yaounde,Active traders,8.0,127.0,19127500.0
+C51591,Garoua,Active traders,1.0,100.0,14367100.0
+C51592,Bamenda,Salaried everyday,23.0,51.0,2651300.0
+C51593,Douala,Remittance receivers,9.0,16.0,4251000.0
+C51594,Douala,Dormant / at risk,325.0,1.0,27100.0
+C51595,Yaounde,Business & SME,1.0,180.0,145772700.0
+C51596,Yaounde,Remittance receivers,29.0,21.0,4458000.0
+C51597,Kribi,Salaried everyday,28.0,51.0,2355300.0
+C51598,Garoua,Salaried everyday,4.0,52.0,2829100.0
+C51599,Douala,Active traders,4.0,134.0,19122100.0
+C51600,Bafoussam,Remittance receivers,63.0,20.0,4373200.0
+C51601,Douala,Salaried everyday,19.0,36.0,2335200.0
+C51602,Yaounde,Salaried everyday,28.0,56.0,2884100.0
+C51603,Yaounde,Dormant / at risk,326.0,5.0,198500.0
+C51604,Yaounde,Salaried everyday,8.0,56.0,2747700.0
+C51605,Yaounde,Remittance receivers,14.0,13.0,2337300.0
+C51606,Yaounde,Active traders,2.0,121.0,16791500.0
+C51607,Douala,Dormant / at risk,359.0,2.0,44400.0
+C51608,Douala,Salaried everyday,4.0,65.0,3276700.0
+C51609,Yaounde,Remittance receivers,8.0,15.0,2911400.0
+C51610,Yaounde,Dormant / at risk,479.0,4.0,113200.0
+C51611,Limbe,Remittance receivers,39.0,18.0,3428300.0
+C51612,Douala,Active traders,9.0,117.0,19352500.0
+C51613,Limbe,Dormant / at risk,305.0,4.0,228000.0
+C51614,Douala,Dormant / at risk,196.0,1.0,23800.0
+C51615,Bamenda,Business & SME,3.0,158.0,125391800.0
+C51616,Yaounde,Salaried everyday,11.0,48.0,2889100.0
+C51617,Kribi,Remittance receivers,7.0,15.0,3395400.0
+C51618,Douala,Dormant / at risk,70.0,4.0,133500.0
+C51619,Douala,Business & SME,5.0,182.0,139969300.0
+C51620,Yaounde,Active traders,1.0,156.0,21249600.0
+C51621,Bamenda,Dormant / at risk,194.0,4.0,166100.0
+C51622,Garoua,Salaried everyday,9.0,58.0,3125900.0
+C51623,Buea,Salaried everyday,10.0,50.0,2746200.0
+C51624,Bafoussam,Dormant / at risk,151.0,7.0,170500.0
+C51625,Kribi,Business & SME,2.0,192.0,144040700.0
+C51626,Douala,Salaried everyday,9.0,63.0,3106600.0
+C51627,Yaounde,Active traders,7.0,138.0,21629600.0
+C51628,Douala,Dormant / at risk,183.0,0.0,0.0
+C51629,Bamenda,Dormant / at risk,114.0,1.0,23300.0
+C51630,Yaounde,Salaried everyday,7.0,50.0,2274800.0
+C51631,Yaounde,Salaried everyday,8.0,59.0,3128000.0
+C51632,Douala,Salaried everyday,6.0,56.0,2926400.0
+C51633,Buea,Salaried everyday,6.0,57.0,2928800.0
+C51634,Yaounde,Salaried everyday,15.0,60.0,3138500.0
+C51635,Douala,Salaried everyday,16.0,56.0,3377300.0
+C51636,Douala,Remittance receivers,24.0,21.0,4050800.0
+C51637,Yaounde,Active traders,9.0,112.0,15020300.0
+C51638,Bafoussam,Salaried everyday,1.0,52.0,2893900.0
+C51639,Bamenda,Dormant / at risk,56.0,3.0,151200.0
+C51640,Douala,Active traders,5.0,122.0,16933000.0
+C51641,Douala,Salaried everyday,8.0,52.0,2896200.0
+C51642,Yaounde,Business & SME,1.0,185.0,146809400.0
+C51643,Douala,Salaried everyday,11.0,72.0,4375100.0
+C51644,Bafoussam,Salaried everyday,1.0,61.0,3754100.0
+C51645,Garoua,Remittance receivers,70.0,19.0,3964400.0
+C51646,Yaounde,Salaried everyday,7.0,54.0,3055300.0
+C51647,Douala,Business & SME,2.0,180.0,151011900.0
+C51648,Limbe,Active traders,8.0,110.0,16321300.0
+C51649,Limbe,Dormant / at risk,118.0,2.0,70200.0
+C51650,Yaounde,Salaried everyday,5.0,55.0,2804400.0
+C51651,Bamenda,Dormant / at risk,120.0,2.0,40000.0
+C51652,Douala,Business & SME,1.0,182.0,147092000.0
+C51653,Garoua,Dormant / at risk,132.0,3.0,92100.0
+C51654,Douala,Salaried everyday,14.0,65.0,3986900.0
+C51655,Bafoussam,Salaried everyday,1.0,56.0,3146700.0
+C51656,Douala,Salaried everyday,7.0,44.0,2578800.0
+C51657,Yaounde,Dormant / at risk,154.0,3.0,56900.0
+C51658,Bafoussam,Salaried everyday,4.0,57.0,2928200.0
+C51659,Garoua,Salaried everyday,8.0,39.0,2145100.0
+C51660,Yaounde,Active traders,1.0,127.0,17872900.0
+C51661,Yaounde,Dormant / at risk,145.0,8.0,266700.0
+C51662,Douala,Active traders,4.0,125.0,18339200.0
+C51663,Yaounde,Salaried everyday,3.0,47.0,2618900.0
+C51664,Yaounde,Salaried everyday,25.0,62.0,3684700.0
+C51665,Yaounde,Business & SME,1.0,164.0,132114000.0
+C51666,Yaounde,Active traders,3.0,125.0,17008900.0
+C51667,Kribi,Salaried everyday,23.0,60.0,3263700.0
+C51668,Douala,Salaried everyday,5.0,49.0,3069000.0
+C51669,Yaounde,Active traders,2.0,116.0,16553800.0
+C51670,Douala,Salaried everyday,1.0,51.0,2545000.0
+C51671,Douala,Business & SME,3.0,207.0,163388900.0
+C51672,Douala,Dormant / at risk,180.0,6.0,188900.0
+C51673,Limbe,Salaried everyday,5.0,46.0,2378500.0
+C51674,Buea,Remittance receivers,36.0,18.0,4234900.0
+C51675,Douala,Active traders,1.0,132.0,18386600.0
+C51676,Bamenda,Salaried everyday,5.0,53.0,2783600.0
+C51677,Douala,Active traders,3.0,134.0,18344200.0
+C51678,Yaounde,Salaried everyday,15.0,56.0,3070600.0
+C51679,Yaounde,Salaried everyday,4.0,47.0,2716700.0
+C51680,Garoua,Dormant / at risk,90.0,5.0,145400.0
+C51681,Yaounde,Active traders,1.0,138.0,20124800.0
+C51682,Bamenda,Dormant / at risk,118.0,11.0,296700.0
+C51683,Bamenda,Salaried everyday,9.0,60.0,3176000.0
+C51684,Buea,Salaried everyday,5.0,59.0,3023700.0
+C51685,Bafoussam,Active traders,1.0,130.0,19431500.0
+C51686,Bafoussam,Dormant / at risk,155.0,1.0,14400.0
+C51687,Yaounde,Remittance receivers,14.0,11.0,2929100.0
+C51688,Yaounde,Salaried everyday,39.0,40.0,2241900.0
+C51689,Douala,Salaried everyday,1.0,50.0,2435100.0
+C51690,Garoua,Salaried everyday,9.0,64.0,3184900.0
+C51691,Douala,Active traders,3.0,129.0,16819100.0
+C51692,Douala,Salaried everyday,6.0,51.0,2682400.0
+C51693,Yaounde,Salaried everyday,12.0,54.0,2742100.0
+C51694,Yaounde,Remittance receivers,42.0,17.0,3284800.0
+C51695,Kribi,Salaried everyday,5.0,54.0,2942100.0
+C51696,Bafoussam,Dormant / at risk,183.0,0.0,0.0
+C51697,Yaounde,Active traders,3.0,141.0,22347600.0
+C51698,Limbe,Salaried everyday,16.0,57.0,3220700.0
+C51699,Kribi,Remittance receivers,31.0,16.0,3818700.0
+C51700,Yaounde,Salaried everyday,4.0,49.0,2569200.0
+C51701,Douala,Active traders,7.0,132.0,16505700.0
+C51702,Yaounde,Active traders,12.0,123.0,16033100.0
+C51703,Limbe,Salaried everyday,10.0,55.0,2749700.0
+C51704,Bafoussam,Dormant / at risk,39.0,3.0,68100.0
+C51705,Douala,Salaried everyday,5.0,38.0,2076900.0
+C51706,Yaounde,Business & SME,4.0,178.0,141223200.0
+C51707,Bafoussam,Salaried everyday,16.0,57.0,3358400.0
+C51708,Yaounde,Active traders,1.0,134.0,17901500.0
+C51709,Yaounde,Dormant / at risk,275.0,1.0,39000.0
+C51710,Kribi,Salaried everyday,7.0,42.0,2598300.0
+C51711,Douala,Active traders,4.0,124.0,17675300.0
+C51712,Bafoussam,Active traders,3.0,151.0,19384900.0
+C51713,Buea,Salaried everyday,11.0,69.0,3569600.0
+C51714,Yaounde,Active traders,8.0,119.0,16795800.0
+C51715,Yaounde,Dormant / at risk,216.0,2.0,68100.0
+C51716,Douala,Dormant / at risk,378.0,2.0,49200.0
+C51717,Yaounde,Active traders,3.0,122.0,17300100.0
+C51718,Bamenda,Salaried everyday,15.0,68.0,3354300.0
+C51719,Bamenda,Salaried everyday,17.0,63.0,3011900.0
+C51720,Bafoussam,Dormant / at risk,116.0,1.0,45600.0
+C51721,Yaounde,Remittance receivers,31.0,14.0,3642800.0
+C51722,Garoua,Remittance receivers,11.0,17.0,3238500.0
+C51723,Douala,Active traders,3.0,141.0,21127100.0
+C51724,Yaounde,Salaried everyday,17.0,46.0,2414500.0
+C51725,Kribi,Active traders,4.0,126.0,18510100.0
+C51726,Yaounde,Active traders,4.0,135.0,18915300.0
+C51727,Bamenda,Salaried everyday,4.0,51.0,2369500.0
+C51728,Yaounde,Active traders,3.0,144.0,21074600.0
+C51729,Douala,Business & SME,2.0,173.0,133366700.0
+C51730,Yaounde,Salaried everyday,16.0,55.0,2906500.0
+C51731,Garoua,Salaried everyday,1.0,53.0,2558900.0
+C51732,Yaounde,Salaried everyday,6.0,38.0,2357700.0
+C51733,Bamenda,Remittance receivers,16.0,19.0,4027000.0
+C51734,Yaounde,Active traders,2.0,161.0,24582800.0
+C51735,Douala,Business & SME,2.0,178.0,147600600.0
+C51736,Douala,Active traders,1.0,133.0,20005400.0
+C51737,Kribi,Active traders,7.0,144.0,20922600.0
+C51738,Yaounde,Salaried everyday,2.0,46.0,2117100.0
+C51739,Garoua,Active traders,3.0,132.0,19771600.0
+C51740,Yaounde,Dormant / at risk,528.0,4.0,128600.0
+C51741,Yaounde,Remittance receivers,42.0,27.0,5203400.0
+C51742,Buea,Business & SME,1.0,189.0,135906300.0
+C51743,Douala,Dormant / at risk,136.0,1.0,37000.0
+C51744,Yaounde,Salaried everyday,4.0,47.0,2778000.0
+C51745,Douala,Remittance receivers,27.0,24.0,5336400.0
+C51746,Kribi,Remittance receivers,30.0,23.0,4906000.0
+C51747,Limbe,Business & SME,4.0,171.0,147350600.0
+C51748,Yaounde,Dormant / at risk,60.0,4.0,115300.0
+C51749,Douala,Salaried everyday,3.0,58.0,3023500.0
+C51750,Yaounde,Salaried everyday,6.0,56.0,2748500.0
+C51751,Buea,Dormant / at risk,96.0,2.0,57500.0
+C51752,Bafoussam,Active traders,1.0,155.0,21724800.0
+C51753,Garoua,Dormant / at risk,247.0,2.0,38600.0
+C51754,Garoua,Active traders,3.0,122.0,17864100.0
+C51755,Douala,Active traders,5.0,119.0,16376400.0
+C51756,Yaounde,Dormant / at risk,319.0,4.0,79400.0
+C51757,Douala,Active traders,5.0,127.0,19593500.0
+C51758,Douala,Salaried everyday,4.0,53.0,2743400.0
+C51759,Douala,Active traders,2.0,120.0,16788200.0
+C51760,Kribi,Salaried everyday,14.0,67.0,3572600.0
+C51761,Garoua,Dormant / at risk,66.0,4.0,232900.0
+C51762,Buea,Dormant / at risk,379.0,1.0,19100.0
+C51763,Douala,Salaried everyday,9.0,48.0,2675500.0
+C51764,Douala,Salaried everyday,7.0,56.0,3029700.0
+C51765,Douala,Dormant / at risk,481.0,2.0,65300.0
+C51766,Yaounde,Salaried everyday,8.0,57.0,3156500.0
+C51767,Garoua,Salaried everyday,8.0,50.0,2638800.0
+C51768,Yaounde,Salaried everyday,6.0,61.0,3128000.0
+C51769,Yaounde,Dormant / at risk,68.0,5.0,179600.0
+C51770,Buea,Active traders,2.0,125.0,17474100.0
+C51771,Yaounde,Salaried everyday,4.0,53.0,2496700.0
+C51772,Buea,Salaried everyday,5.0,63.0,3038100.0
+C51773,Kribi,Salaried everyday,3.0,48.0,2925400.0
+C51774,Yaounde,Active traders,12.0,125.0,17082400.0
+C51775,Bafoussam,Salaried everyday,19.0,56.0,2873500.0
+C51776,Garoua,Business & SME,2.0,175.0,134215700.0
+C51777,Douala,Dormant / at risk,209.0,1.0,15500.0
+C51778,Yaounde,Business & SME,4.0,170.0,115456600.0
+C51779,Douala,Salaried everyday,9.0,56.0,2785100.0
+C51780,Limbe,Salaried everyday,15.0,47.0,2729800.0
+C51781,Yaounde,Salaried everyday,4.0,42.0,2434200.0
+C51782,Yaounde,Active traders,2.0,129.0,19351200.0
+C51783,Douala,Salaried everyday,5.0,62.0,3306300.0
+C51784,Buea,Salaried everyday,4.0,54.0,2853100.0
+C51785,Yaounde,Remittance receivers,37.0,15.0,4016200.0
+C51786,Douala,Active traders,2.0,141.0,20374900.0
+C51787,Yaounde,Remittance receivers,12.0,13.0,2393700.0
+C51788,Yaounde,Active traders,1.0,159.0,24289400.0
+C51789,Yaounde,Salaried everyday,14.0,56.0,3008200.0
+C51790,Yaounde,Business & SME,3.0,176.0,140623400.0
+C51791,Douala,Active traders,12.0,136.0,18444300.0
+C51792,Douala,Salaried everyday,4.0,60.0,3432700.0
+C51793,Douala,Dormant / at risk,117.0,3.0,84100.0
+C51794,Yaounde,Dormant / at risk,52.0,3.0,164200.0
+C51795,Bamenda,Remittance receivers,7.0,14.0,3140800.0
+C51796,Douala,Dormant / at risk,234.0,3.0,65300.0
+C51797,Yaounde,Active traders,1.0,124.0,17855900.0
+C51798,Bamenda,Salaried everyday,6.0,56.0,3139600.0
+C51799,Douala,Dormant / at risk,213.0,5.0,152400.0
+C51800,Garoua,Remittance receivers,81.0,19.0,4876100.0
+C51801,Douala,Salaried everyday,8.0,52.0,2641400.0
+C51802,Garoua,Dormant / at risk,247.0,4.0,166800.0
+C51803,Yaounde,Dormant / at risk,118.0,3.0,56600.0
+C51804,Bafoussam,Active traders,1.0,138.0,18510700.0
+C51805,Douala,Active traders,4.0,150.0,21935800.0
+C51806,Buea,Active traders,5.0,147.0,21474900.0
+C51807,Yaounde,Active traders,6.0,129.0,19177100.0
+C51808,Yaounde,Salaried everyday,10.0,58.0,3145900.0
+C51809,Buea,Salaried everyday,7.0,54.0,2766700.0
+C51810,Douala,Dormant / at risk,144.0,1.0,22800.0
+C51811,Buea,Business & SME,4.0,178.0,133511600.0
+C51812,Douala,Dormant / at risk,324.0,5.0,204200.0
+C51813,Limbe,Business & SME,1.0,170.0,128706500.0
+C51814,Douala,Salaried everyday,4.0,52.0,3046300.0
+C51815,Buea,Dormant / at risk,106.0,5.0,136900.0
+C51816,Douala,Salaried everyday,6.0,44.0,2855200.0
+C51817,Yaounde,Dormant / at risk,177.0,1.0,67200.0
+C51818,Bamenda,Active traders,7.0,134.0,20513300.0
+C51819,Douala,Active traders,2.0,147.0,20388200.0
+C51820,Douala,Business & SME,1.0,195.0,151202200.0
+C51821,Yaounde,Salaried everyday,2.0,49.0,2721300.0
+C51822,Yaounde,Active traders,5.0,137.0,19981900.0
+C51823,Douala,Salaried everyday,9.0,64.0,3279100.0
+C51824,Douala,Salaried everyday,16.0,49.0,2569600.0
+C51825,Yaounde,Active traders,7.0,127.0,18370400.0
+C51826,Yaounde,Active traders,1.0,120.0,17977800.0
+C51827,Bamenda,Salaried everyday,9.0,54.0,2791300.0
+C51828,Douala,Active traders,2.0,118.0,15941800.0
+C51829,Yaounde,Salaried everyday,7.0,57.0,2733600.0
+C51830,Bamenda,Salaried everyday,22.0,43.0,2078800.0
+C51831,Bafoussam,Remittance receivers,39.0,20.0,4379100.0
+C51832,Bamenda,Active traders,1.0,132.0,21528900.0
+C51833,Douala,Salaried everyday,10.0,59.0,3835600.0
+C51834,Bafoussam,Salaried everyday,6.0,48.0,2364100.0
+C51835,Douala,Active traders,6.0,158.0,24321700.0
+C51836,Yaounde,Active traders,2.0,155.0,22470200.0
+C51837,Yaounde,Active traders,15.0,152.0,22373900.0
+C51838,Douala,Active traders,10.0,124.0,17394400.0
+C51839,Douala,Salaried everyday,13.0,47.0,2658500.0
+C51840,Douala,Active traders,7.0,123.0,19545500.0
+C51841,Douala,Salaried everyday,1.0,45.0,2859100.0
+C51842,Bamenda,Business & SME,6.0,185.0,135332200.0
+C51843,Douala,Salaried everyday,5.0,56.0,3228400.0
+C51844,Yaounde,Remittance receivers,74.0,29.0,5080900.0
+C51845,Buea,Dormant / at risk,171.0,2.0,61300.0
+C51846,Douala,Active traders,4.0,129.0,16201800.0
+C51847,Douala,Salaried everyday,7.0,46.0,2147500.0
+C51848,Yaounde,Remittance receivers,50.0,20.0,3752000.0
+C51849,Douala,Business & SME,4.0,168.0,124796800.0
+C51850,Bafoussam,Remittance receivers,28.0,15.0,2969900.0
+C51851,Douala,Salaried everyday,5.0,50.0,2587700.0
+C51852,Limbe,Active traders,7.0,127.0,17436500.0
+C51853,Limbe,Active traders,6.0,130.0,19727100.0
+C51854,Yaounde,Salaried everyday,10.0,40.0,1976300.0
+C51855,Yaounde,Business & SME,2.0,166.0,116665700.0
+C51856,Bafoussam,Active traders,8.0,123.0,18137000.0
+C51857,Yaounde,Dormant / at risk,136.0,1.0,29400.0
+C51858,Limbe,Active traders,2.0,128.0,18179000.0
+C51859,Buea,Active traders,2.0,148.0,21688500.0
+C51860,Buea,Salaried everyday,28.0,43.0,2398400.0
+C51861,Yaounde,Active traders,6.0,139.0,19676100.0
+C51862,Yaounde,Active traders,1.0,111.0,15623300.0
+C51863,Douala,Salaried everyday,10.0,46.0,2078800.0
+C51864,Garoua,Dormant / at risk,342.0,3.0,142000.0
+C51865,Yaounde,Dormant / at risk,214.0,3.0,148600.0
+C51866,Bamenda,Dormant / at risk,43.0,4.0,107400.0
+C51867,Douala,Active traders,1.0,124.0,16605500.0
+C51868,Buea,Active traders,4.0,131.0,18722200.0
+C51869,Yaounde,Remittance receivers,22.0,19.0,3736500.0
+C51870,Yaounde,Dormant / at risk,108.0,5.0,168900.0
+C51871,Yaounde,Remittance receivers,53.0,11.0,3298900.0
+C51872,Douala,Salaried everyday,10.0,57.0,2591100.0
+C51873,Bafoussam,Dormant / at risk,216.0,4.0,191600.0
+C51874,Yaounde,Active traders,9.0,126.0,18994000.0
+C51875,Yaounde,Salaried everyday,12.0,65.0,3185500.0
+C51876,Bamenda,Salaried everyday,2.0,44.0,2565800.0
+C51877,Yaounde,Dormant / at risk,135.0,4.0,113500.0
+C51878,Douala,Active traders,1.0,135.0,17568500.0
+C51879,Yaounde,Remittance receivers,24.0,11.0,1915200.0
+C51880,Yaounde,Active traders,8.0,136.0,17810300.0
+C51881,Douala,Salaried everyday,34.0,67.0,3507600.0
+C51882,Bafoussam,Business & SME,7.0,194.0,153989700.0
+C51883,Buea,Salaried everyday,4.0,61.0,3322800.0
+C51884,Bamenda,Salaried everyday,5.0,68.0,3654300.0
+C51885,Garoua,Business & SME,2.0,173.0,133539200.0
+C51886,Yaounde,Business & SME,3.0,165.0,125154700.0
+C51887,Garoua,Salaried everyday,14.0,60.0,3536400.0
+C51888,Limbe,Salaried everyday,3.0,41.0,2160400.0
+C51889,Yaounde,Dormant / at risk,60.0,5.0,160100.0
+C51890,Bafoussam,Business & SME,2.0,179.0,137147800.0
+C51891,Douala,Salaried everyday,3.0,46.0,2540500.0
+C51892,Bafoussam,Remittance receivers,12.0,30.0,6225600.0
+C51893,Bamenda,Active traders,4.0,132.0,18361500.0
+C51894,Garoua,Remittance receivers,20.0,17.0,3836200.0
+C51895,Kribi,Dormant / at risk,107.0,3.0,76500.0
+C51896,Buea,Salaried everyday,14.0,54.0,2543600.0
+C51897,Douala,Active traders,2.0,136.0,18688600.0
+C51898,Yaounde,Remittance receivers,17.0,14.0,2603500.0
+C51899,Yaounde,Dormant / at risk,182.0,3.0,60700.0
+C51900,Douala,Business & SME,5.0,184.0,154269300.0
+C51901,Buea,Business & SME,2.0,174.0,131703300.0
+C51902,Kribi,Dormant / at risk,354.0,4.0,128900.0
+C51903,Douala,Salaried everyday,29.0,55.0,2379700.0
+C51904,Douala,Business & SME,3.0,186.0,155387900.0
+C51905,Limbe,Remittance receivers,9.0,26.0,6780600.0
+C51906,Yaounde,Active traders,11.0,147.0,21700100.0
+C51907,Douala,Active traders,4.0,128.0,18154700.0
+C51908,Douala,Active traders,18.0,128.0,19540300.0
+C51909,Buea,Salaried everyday,8.0,52.0,2832200.0
+C51910,Douala,Active traders,1.0,136.0,19717100.0
+C51911,Bafoussam,Salaried everyday,9.0,56.0,2572400.0
+C51912,Douala,Remittance receivers,38.0,14.0,3593400.0
+C51913,Douala,Dormant / at risk,61.0,3.0,118700.0
+C51914,Bamenda,Salaried everyday,12.0,63.0,4158400.0
+C51915,Garoua,Dormant / at risk,51.0,4.0,193800.0
+C51916,Douala,Salaried everyday,5.0,46.0,2281400.0
+C51917,Douala,Salaried everyday,11.0,65.0,3733800.0
+C51918,Douala,Salaried everyday,2.0,50.0,2522800.0
+C51919,Yaounde,Active traders,8.0,131.0,18111600.0
+C51920,Yaounde,Dormant / at risk,186.0,1.0,16400.0
+C51921,Bamenda,Active traders,2.0,123.0,16614900.0
+C51922,Douala,Salaried everyday,2.0,55.0,3018200.0
+C51923,Yaounde,Salaried everyday,5.0,59.0,2977400.0
+C51924,Douala,Remittance receivers,30.0,15.0,2950200.0
+C51925,Douala,Active traders,8.0,152.0,21344900.0
+C51926,Douala,Business & SME,2.0,189.0,140960600.0
+C51927,Douala,Salaried everyday,5.0,53.0,2711300.0
+C51928,Yaounde,Active traders,11.0,118.0,16041000.0
+C51929,Yaounde,Salaried everyday,6.0,59.0,3386400.0
+C51930,Douala,Salaried everyday,4.0,50.0,2717800.0
+C51931,Kribi,Active traders,4.0,143.0,19475900.0
+C51932,Buea,Active traders,2.0,131.0,17770000.0
+C51933,Bafoussam,Active traders,3.0,108.0,15902000.0
+C51934,Douala,Salaried everyday,5.0,42.0,2009800.0
+C51935,Yaounde,Active traders,2.0,133.0,19506400.0
+C51936,Yaounde,Salaried everyday,11.0,47.0,2507300.0
+C51937,Douala,Active traders,6.0,125.0,17457700.0
+C51938,Douala,Remittance receivers,28.0,21.0,4050300.0
+C51939,Douala,Business & SME,1.0,153.0,113360200.0
+C51940,Douala,Active traders,12.0,111.0,14565200.0
+C51941,Yaounde,Salaried everyday,16.0,44.0,2021800.0
+C51942,Buea,Salaried everyday,7.0,59.0,3121200.0
+C51943,Yaounde,Remittance receivers,16.0,13.0,2038700.0
+C51944,Garoua,Salaried everyday,12.0,45.0,2432700.0
+C51945,Bafoussam,Business & SME,5.0,186.0,148241300.0
+C51946,Yaounde,Salaried everyday,1.0,56.0,3306600.0
+C51947,Yaounde,Salaried everyday,23.0,46.0,2205900.0
+C51948,Douala,Dormant / at risk,166.0,2.0,97600.0
+C51949,Garoua,Business & SME,1.0,181.0,148668500.0
+C51950,Douala,Salaried everyday,4.0,59.0,3161000.0
+C51951,Douala,Dormant / at risk,84.0,2.0,65400.0
+C51952,Yaounde,Dormant / at risk,81.0,6.0,149300.0
+C51953,Kribi,Active traders,2.0,140.0,20462700.0
+C51954,Bamenda,Active traders,5.0,136.0,18620100.0
+C51955,Yaounde,Salaried everyday,7.0,65.0,3629800.0
+C51956,Buea,Salaried everyday,4.0,65.0,3557100.0
+C51957,Buea,Business & SME,1.0,171.0,129750300.0
+C51958,Yaounde,Salaried everyday,11.0,49.0,2518500.0
+C51959,Yaounde,Remittance receivers,34.0,15.0,3739500.0
+C51960,Douala,Dormant / at risk,107.0,3.0,128700.0
+C51961,Bamenda,Remittance receivers,80.0,19.0,3996000.0
+C51962,Douala,Salaried everyday,11.0,68.0,4157200.0
+C51963,Douala,Salaried everyday,2.0,52.0,2563700.0
+C51964,Yaounde,Salaried everyday,5.0,70.0,4066700.0
+C51965,Yaounde,Active traders,14.0,137.0,21012600.0
+C51966,Kribi,Salaried everyday,3.0,55.0,2613600.0
+C51967,Douala,Salaried everyday,3.0,51.0,2654000.0
+C51968,Bafoussam,Salaried everyday,4.0,56.0,2650600.0
+C51969,Bafoussam,Business & SME,1.0,178.0,135704300.0
+C51970,Yaounde,Business & SME,5.0,183.0,147921800.0
+C51971,Yaounde,Active traders,4.0,135.0,20790400.0
+C51972,Bafoussam,Salaried everyday,10.0,71.0,4047100.0
+C51973,Limbe,Remittance receivers,54.0,27.0,6207200.0
+C51974,Yaounde,Dormant / at risk,180.0,1.0,10900.0
+C51975,Douala,Dormant / at risk,92.0,4.0,94700.0
+C51976,Douala,Dormant / at risk,146.0,4.0,145300.0
+C51977,Douala,Dormant / at risk,84.0,4.0,105800.0
+C51978,Garoua,Remittance receivers,36.0,28.0,6732700.0
+C51979,Douala,Salaried everyday,5.0,53.0,2688700.0
+C51980,Yaounde,Dormant / at risk,149.0,5.0,143200.0
+C51981,Bafoussam,Salaried everyday,7.0,52.0,2482700.0
+C51982,Douala,Active traders,1.0,141.0,20549400.0
+C51983,Yaounde,Dormant / at risk,236.0,6.0,245900.0
+C51984,Yaounde,Dormant / at risk,39.0,7.0,175500.0
+C51985,Douala,Salaried everyday,5.0,52.0,2516400.0
+C51986,Douala,Dormant / at risk,73.0,6.0,193800.0
+C51987,Garoua,Salaried everyday,32.0,56.0,3086000.0
+C51988,Yaounde,Salaried everyday,6.0,48.0,2648500.0
+C51989,Yaounde,Salaried everyday,1.0,57.0,2712300.0
+C51990,Douala,Business & SME,1.0,198.0,149630700.0
+C51991,Douala,Salaried everyday,1.0,55.0,2924600.0
+C51992,Yaounde,Active traders,10.0,128.0,19263500.0
+C51993,Bafoussam,Active traders,8.0,147.0,20376100.0
+C51994,Douala,Salaried everyday,12.0,54.0,3164000.0
+C51995,Bafoussam,Remittance receivers,60.0,14.0,3910500.0
+C51996,Douala,Business & SME,5.0,154.0,114683600.0
+C51997,Yaounde,Active traders,10.0,133.0,17871400.0
+C51998,Yaounde,Salaried everyday,8.0,50.0,3263700.0
+C51999,Douala,Dormant / at risk,140.0,5.0,146700.0
